@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nifty 50 Assistant</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1b1f24;--mute:#5d6672;--line:#e2e6ea;--buy:#0b7a43;--watch:#9a6700;--avoid:#b42318}
+@media (prefers-color-scheme:dark){:root{--bg:#111418;--card:#1a1f25;--ink:#eceff3;--mute:#9aa4b0;--line:#2b323a;--buy:#3fbf7f;--watch:#e0a82e;--avoid:#f1706a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{padding:16px 16px 8px}
+h1{font-size:20px;margin:0 0 2px}
+.sub{color:var(--mute);font-size:13px}
+.warn{margin:10px 16px;padding:10px 12px;border:1px solid var(--line);border-left:4px solid var(--watch);background:var(--card);border-radius:8px;font-size:13px}
+.alert{margin:10px 16px;padding:12px;border-radius:8px;font-weight:600;border:2px solid var(--avoid);color:var(--avoid);background:var(--card)}
+.mkt{margin:10px 16px;padding:10px 12px;border:1px solid var(--line);background:var(--card);border-radius:8px;font-size:13px}
+nav{display:flex;gap:8px;padding:8px 16px}
+nav button{flex:1;padding:10px 4px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;font:inherit;font-weight:600}
+nav button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+main{padding:0 16px 32px;display:grid;gap:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.sym{font-weight:700;font-size:16px}
+.badge{font-weight:700;font-size:12px;padding:3px 8px;border-radius:99px;border:1px solid currentColor}
+.BUY,.ACCUMULATE,.HOLD,.OK{color:var(--buy)}.WATCH,.REVIEW,.CAUTION{color:var(--watch)}.AVOID,.SKIP,.SELL,.FALLING{color:var(--avoid)}
+.meta{color:var(--mute);font-size:13px;margin-top:2px}
+.bar{height:6px;background:var(--line);border-radius:3px;margin:8px 0}
+.bar i{display:block;height:100%;border-radius:3px;background:currentColor}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0;font-size:13px;color:var(--ink)}
+.grid b{display:block;font-size:15px}
+ul{margin:6px 0 0;padding-left:18px;color:var(--mute);font-size:13px}
+.hist{margin-top:8px;font-size:12px;color:var(--mute);border-top:1px dashed var(--line);padding-top:6px}
+.news{margin-top:8px;font-size:12px;border-top:1px dashed var(--line);padding-top:6px;color:var(--mute)}
+.news a{color:var(--ink)}
+.flag{color:var(--avoid);font-weight:700}
+form{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+form label{font-size:12px;color:var(--mute);display:block}
+form input,form select{width:100%;padding:9px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit}
+form .full{grid-column:1/-1}
+button.act{padding:10px;border:0;border-radius:8px;background:var(--ink);color:var(--bg);font:inherit;font-weight:700}
+button.small{padding:4px 10px;border:1px solid var(--line);border-radius:6px;background:transparent;color:var(--mute);font:inherit;font-size:12px}
+textarea{width:100%;min-height:70px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px;font:12px monospace}
+.pl{font-weight:700}
+footer{padding:0 16px 40px;color:var(--mute);font-size:12px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Nifty 50 Assistant</h1>
+  <div class="sub" id="asof"></div>
+</header>
+<div class="warn"><b>Read this first.</b> These are rule-based scores from past prices and company numbers. They are <b>not</b> a chance of profit, not a guarantee and not licensed investment advice. Any stock can fall. Use a stop-loss and risk only money you can afford to lose.</div>
+<div id="alert"></div>
+<div id="mkt"></div>
+<nav>
+  <button id="b-hold" aria-pressed="false">My holdings</button>
+  <button id="b-short" aria-pressed="true">Short term</button>
+  <button id="b-long" aria-pressed="false">Long term</button>
+</nav>
+<main id="list"></main>
+<footer id="foot"></footer>
+<script>
+const D = __DATA__;
+const KEY = "nifty_assistant_holdings_v1";
+const pct = x => x == null ? "n/a" : (x * 100).toFixed(0) + "%";
+const inr = x => "₹" + Number(x).toLocaleString("en-IN", {maximumFractionDigits: 2});
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : "";
+const BAD = /\b(fraud|probe|raid|default|downgrade[sd]?|plunge[sd]?|crash(es|ed)?|penalty|resign(s|ed|ation)?|lawsuit|ban(ned)?|slump(s|ed)?|profit warning|investigation|scam)\b/i;
+let tab = "hold";
+
+/* ---------- saved holdings (stored only in this browser) ---------- */
+function loadH() { try { return JSON.parse(localStorage.getItem(KEY) || "[]"); } catch (e) { return []; } }
+function saveH(h) { try { localStorage.setItem(KEY, JSON.stringify(h)); } catch (e) { alert("This browser would not save your list. Use the backup box to keep a copy."); } }
+
+/* ---------- keep / sell logic ---------- */
+function evaluate(h) {
+  const s = D.short.find(r => r.symbol === h.symbol);
+  const l = D.long.find(r => r.symbol === h.symbol);
+  if (!s) return {verdict: "REVIEW", why: ["No price data for this stock today. Check it in Zerodha."], px: null};
+  const px = s.price, ret = px / h.price - 1, atrPct = s.atr / s.price;
+  const stop = h.price * (1 - 3 * atrPct), target = h.price * (1 + 5 * atrPct);
+  const days = Math.floor((Date.now() - new Date(h.date).getTime()) / 864e5);
+  const m = D.market, why = [];
+  let verdict = "HOLD";
+  if (h.type === "short") {
+    if (px <= stop) { verdict = "SELL"; why.push("Price is at or below your stop-loss (" + inr(stop) + "). Sell to limit the loss."); }
+    else if (px >= target) { verdict = "SELL"; why.push("Price reached your target (" + inr(target) + "). Book the profit."); }
+    else if (s.score < 50) { verdict = "SELL"; why.push("Signal turned weak (score " + s.score + "/100)."); }
+    else if (m && m.status === "FALLING" && px < s.sma50) { verdict = "SELL"; why.push("Market is falling and this stock is below its 50-day average."); }
+    else {
+      if (s.score < 70) { verdict = "WATCH"; why.push("Signal is not strong any more (score " + s.score + "/100)."); }
+      if ((px - stop) / px < 0.015) { verdict = "WATCH"; why.push("Price is within 1.5% of your stop-loss."); }
+      if (m && m.status === "FALLING") { if (verdict === "HOLD") verdict = "WATCH"; why.push("Market is falling. Keep your stop-loss ready."); }
+      if (days > 90) { verdict = "REVIEW"; why.push("Held for " + days + " days, longer than the 3-month plan. Decide whether to keep it."); }
+      if (verdict === "HOLD") why.push("Trend and score are still fine. Keep, stop-loss " + inr(stop) + ", target " + inr(target) + ".");
+    }
+  } else {
+    if (l && l.score < 55) { verdict = "REVIEW"; why.push("Business score dropped to " + l.score + "/100. Re-check why you own it."); }
+    if (ret <= -0.25) { verdict = "REVIEW"; why.push("Down " + Math.abs(ret * 100).toFixed(0) + "% from your buy price. Re-check the business, not the daily price."); }
+    if (m && m.status === "FALLING" && verdict === "HOLD") why.push("Market is falling. For long-term holdings dips are normal, so do not panic-sell.");
+    if (verdict === "HOLD") why.push("Long-term holding looks fine. No action needed.");
+  }
+  return {verdict, why, px, ret, stop, target, s, l};
+}
+
+/* ---------- rendering ---------- */
+function newsHtml(sym) {
+  const items = (D.news && D.news[sym]) || [];
+  if (!items.length) return "";
+  return `<div class="news"><b>Latest headlines</b><ul>${items.map(n => {
+    const flag = BAD.test(n.title) ? ' <span class="flag">⚠ read this</span>' : "";
+    const u = safeUrl(n.link);
+    const t = u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n.title)}</a>` : esc(n.title);
+    return `<li>${t}${flag} <span>(${esc(n.source)} ${esc(n.date)})</span></li>`;
+  }).join("")}</ul><div>Headlines are shown for you to read. The bot does not judge them, except to mark scary words.</div></div>`;
+}
+
+function holdCard(h, i) {
+  const e = evaluate(h);
+  const invested = h.price * h.qty;
+  const cur = e.px == null ? null : e.px * h.qty;
+  const pl = cur == null ? null : cur - invested;
+  const plTxt = pl == null ? "n/a" : (pl >= 0 ? "+" : "") + inr(pl) + " (" + (e.ret * 100).toFixed(1) + "%)";
+  return `<div class="card ${e.verdict}">
+    <div class="row"><span class="sym">${esc(h.symbol)}</span><span class="badge">${e.verdict}</span></div>
+    <div class="meta">${h.qty} shares at ${inr(h.price)} · ${h.type === "short" ? "Short term" : "Long term"} · bought ${esc(h.date)}</div>
+    <div class="grid"><div>Invested<b>${inr(invested)}</b></div><div>Now<b>${cur == null ? "n/a" : inr(cur)}</b></div><div>Profit/Loss<b class="pl ${pl != null && pl < 0 ? "SELL" : "HOLD"}">${plTxt}</b></div></div>
+    <ul>${e.why.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
+    ${h.type === "short" && e.stop ? `<div class="meta">Stop-loss ${inr(e.stop)} · Target ${inr(e.target)}</div>` : ""}
+    ${newsHtml(h.symbol)}
+    <div style="margin-top:8px"><button class="small" data-del="${i}">Remove (I sold it)</button></div></div>`;
+}
+
+function holdView() {
+  const hs = loadH();
+  const syms = D.short.map(r => r.symbol).sort();
+  const today = new Date().toISOString().slice(0, 10);
+  let total = 0, now = 0;
+  hs.forEach(h => { const s = D.short.find(r => r.symbol === h.symbol); total += h.price * h.qty; now += (s ? s.price : h.price) * h.qty; });
+  const summary = hs.length ? `<div class="card"><div class="grid"><div>Total invested<b>${inr(total)}</b></div><div>Worth now<b>${inr(now)}</b></div><div>Overall<b class="pl ${now < total ? "SELL" : "HOLD"}">${now >= total ? "+" : ""}${inr(now - total)}</b></div></div></div>` : "";
+  return `<div class="card"><div class="sym">Add a stock you bought</div>
+    <form id="addf">
+      <div class="full"><label>Stock</label><select id="f-sym">${syms.map(s => `<option>${esc(s)}</option>`).join("")}</select></div>
+      <div><label>Buy price per share (₹)</label><input id="f-price" type="number" step="0.05" min="0" required></div>
+      <div><label>How many shares</label><input id="f-qty" type="number" step="1" min="1" required></div>
+      <div><label>Date bought</label><input id="f-date" type="date" value="${today}" max="${today}" required></div>
+      <div><label>Plan</label><select id="f-type"><option value="short">Short term (1-3 months)</option><option value="long">Long term (3+ years)</option></select></div>
+      <div class="full"><button class="act" type="submit" style="width:100%">Save to my holdings</button></div>
+    </form></div>
+    ${summary}
+    ${hs.length ? hs.map(holdCard).join("") : '<div class="card meta">No holdings yet. Add the stocks you bought above. After every evening update, this tab tells you HOLD, WATCH, REVIEW or SELL for each one.</div>'}
+    <details class="card"><summary>Backup my list</summary>
+      <div class="meta" style="margin:6px 0">Your list is saved only in this browser on this device. Copy this text somewhere safe. To restore, paste it back and press Restore.</div>
+      <textarea id="bk">${esc(JSON.stringify(hs))}</textarea>
+      <div style="margin-top:6px"><button class="small" id="restore">Restore from text</button></div></details>`;
+}
+
+function bindHold() {
+  const f = document.getElementById("addf");
+  if (!f) return;
+  const sel = document.getElementById("f-sym"), pr = document.getElementById("f-price");
+  const fill = () => { const s = D.short.find(r => r.symbol === sel.value); if (s && !pr.value) pr.placeholder = "Latest close " + s.price; };
+  sel.onchange = fill; fill();
+  f.onsubmit = ev => {
+    ev.preventDefault();
+    const h = loadH();
+    h.push({symbol: sel.value, price: parseFloat(pr.value), qty: parseInt(document.getElementById("f-qty").value, 10),
+            date: document.getElementById("f-date").value, type: document.getElementById("f-type").value});
+    saveH(h); render();
+  };
+  document.querySelectorAll("[data-del]").forEach(b => b.onclick = () => {
+    const h = loadH(); h.splice(+b.dataset.del, 1); saveH(h); render();
+  });
+  document.getElementById("restore").onclick = () => {
+    try {
+      const a = JSON.parse(document.getElementById("bk").value);
+      if (!Array.isArray(a)) throw 0;
+      const ok = a.filter(x => x && typeof x.symbol === "string" && x.price > 0 && x.qty > 0 && /^\d{4}-\d{2}-\d{2}$/.test(x.date) && (x.type === "short" || x.type === "long"));
+      saveH(ok); render();
+    } catch (e) { alert("That text is not a valid backup."); }
+  };
+}
+
+function shortCard(r) {
+  const h = r.history;
+  const hist = h.signals
+    ? `On this stock's own last 5 years, days scoring 70+ were followed by a gain after ~2 months <b>${pct(h.hit_rate)}</b> of the time (average ${(h.avg_return*100).toFixed(1)}%), versus ${pct(h.base_hit_rate)} for any random day. Based on ${h.signals} past days. Past results do not predict the future.`
+    : "This stock never scored 70+ in the last 5 years, so there is no past record for the rule.";
+  return `<div class="card ${r.signal}">
+    <div class="row"><span class="sym">${esc(r.symbol)}</span><span class="badge">${r.signal}</span></div>
+    <div class="meta">Price ${inr(r.price)} · Score ${r.score}/100</div>
+    <div class="bar"><i style="width:${r.score}%"></i></div>
+    <div class="grid"><div>Entry<b>${inr(r.price)}</b></div><div>Stop-loss<b>${inr(r.stop_loss)}</b></div><div>Target<b>${inr(r.target)}</b></div></div>
+    <ul>${r.reasons.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
+    <div class="hist">${hist}</div></div>`;
+}
+function longCard(r) {
+  const miss = r.missing.length ? `<li>Data missing for: ${esc(r.missing.join(", "))}</li>` : "";
+  return `<div class="card ${r.signal}">
+    <div class="row"><span class="sym">${esc(r.symbol)}</span><span class="badge">${r.signal}</span></div>
+    <div class="meta">${esc(r.name)}${r.sector ? " · " + esc(r.sector) : ""}<br>Price ${inr(r.price)} · Score ${r.score}/100</div>
+    <div class="bar"><i style="width:${r.score}%"></i></div>
+    <ul>${r.reasons.map(x => `<li>${esc(x)}</li>`).join("")}${miss}</ul></div>`;
+}
+
+function topBanners() {
+  const hs = loadH(), sells = hs.filter(h => evaluate(h).verdict === "SELL").map(h => h.symbol);
+  document.getElementById("alert").innerHTML = sells.length
+    ? `<div class="alert">⚠ SELL signal for ${sells.length} of your stocks: ${esc(sells.join(", "))}. Open "My holdings" for the reasons.</div>` : "";
+  const m = D.market;
+  document.getElementById("mkt").innerHTML = m
+    ? `<div class="mkt"><b>Market (Nifty 50): <span class="${m.status}">${m.status}</span></b> · 1 day ${(m.d1*100).toFixed(1)}% · 5 days ${(m.d5*100).toFixed(1)}% · ${(m.from_high*100).toFixed(0)}% from 1-year high${m.reasons.length ? "<br>" + esc(m.reasons.join(". ")) + "." : ""}</div>`
+    : `<div class="mkt">Market trend data was not available in the last update.</div>`;
+}
+
+const FOOT = {
+  hold: "Keep/sell verdicts use your buy price and today's data. Short-term stop-loss = 3x ATR below your buy price, target = 5x ATR above. Verdicts update once a day after market close, so they are not live prices. Check the live price in Zerodha before you act.",
+  short: "Short-term score: trend, 3-month momentum, RSI, volume and how stretched the price is. Stop-loss = 3x ATR below price, target = 5x ATR above.",
+  long: "Long-term score: return on equity, margins, profit and revenue growth, debt, P/E, multi-year price growth and trend. Company numbers come from Yahoo Finance and may be delayed or wrong."
+};
+function render() {
+  topBanners();
+  const el = document.getElementById("list");
+  if (tab === "hold") { el.innerHTML = holdView(); bindHold(); }
+  else el.innerHTML = D[tab].map(tab === "short" ? shortCard : longCard).join("");
+  ["hold", "short", "long"].forEach(t => document.getElementById("b-" + t).setAttribute("aria-pressed", tab === t));
+  document.getElementById("foot").textContent = FOOT[tab];
+}
+document.getElementById("asof").textContent = `Prices as of ${D.as_of} close · updated ${D.generated}`;
+["hold", "short", "long"].forEach(t => document.getElementById("b-" + t).onclick = () => { tab = t; render(); });
+render();
+</script>
+</body>
+</html>
