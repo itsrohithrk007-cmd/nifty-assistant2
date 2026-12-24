@@ -1,1181 +1,1181 @@
 {
- "as_of": "23 Dec 2026",
- "generated": "23 Dec 2026 17:37 UTC",
+ "as_of": "24 Dec 2026",
+ "generated": "24 Dec 2026 17:28 UTC",
  "short": [
   {
-   "symbol": "ICICIBANK",
-   "price": 1632.1,
-   "atr": 31.36,
-   "sma50": 1543.96,
-   "sma200": 1387.63,
-   "score": 90,
+   "symbol": "TRENT",
+   "price": 3211.0,
+   "atr": 87.69,
+   "sma50": 3132.34,
+   "sma200": 2886.6,
+   "score": 91,
    "signal": "BUY",
-   "stop_loss": 1538.03,
-   "target": 1788.88,
+   "stop_loss": 2947.94,
+   "target": 3649.44,
    "reasons": [
     "Price above 50-day average",
     "50-day above 200-day average (uptrend)",
-    "3-month move +21.3%",
+    "3-month move +15.4%",
+    "RSI 50 (healthy)"
+   ],
+   "history": {
+    "signals": 315,
+    "hit_rate": 0.7523809523809524,
+    "avg_return": 0.148152368286495,
+    "base_hit_rate": 0.6020100502512563,
+    "base_avg_return": 0.05127860262949455
+   }
+  },
+  {
+   "symbol": "ICICIBANK",
+   "price": 1630.0,
+   "atr": 30.32,
+   "sma50": 1549.76,
+   "sma200": 1388.97,
+   "score": 90,
+   "signal": "BUY",
+   "stop_loss": 1539.05,
+   "target": 1781.58,
+   "reasons": [
+    "Price above 50-day average",
+    "50-day above 200-day average (uptrend)",
+    "3-month move +21.7%",
     "RSI 53 (healthy)"
    ],
    "history": {
-    "signals": 433,
-    "hit_rate": 0.6096997690531177,
-    "avg_return": 0.01504154016786947,
+    "signals": 434,
+    "hit_rate": 0.6105990783410138,
+    "avg_return": 0.01539657910368062,
     "base_hit_rate": 0.6170854271356784,
-    "base_avg_return": 0.026824514540636814
+    "base_avg_return": 0.02691972631299438
    }
   },
   {
    "symbol": "KOTAKBANK",
-   "price": 510.6,
-   "atr": 10.76,
-   "sma50": 486.8,
-   "sma200": 415.14,
+   "price": 510.0,
+   "atr": 10.6,
+   "sma50": 488.14,
+   "sma200": 415.63,
    "score": 90,
    "signal": "BUY",
-   "stop_loss": 478.32,
-   "target": 564.4,
+   "stop_loss": 478.2,
+   "target": 563.0,
    "reasons": [
     "Price above 50-day average",
     "50-day above 200-day average (uptrend)",
-    "3-month move +23.1%",
+    "3-month move +23.6%",
     "RSI 52 (healthy)"
    ],
    "history": {
-    "signals": 255,
-    "hit_rate": 0.4,
-    "avg_return": 0.00478470234985737,
+    "signals": 256,
+    "hit_rate": 0.40234375,
+    "avg_return": 0.005487376569036213,
     "base_hit_rate": 0.5115577889447236,
-    "base_avg_return": 0.014101507043582382
-   }
-  },
-  {
-   "symbol": "ITC",
-   "price": 303.9,
-   "atr": 6.02,
-   "sma50": 286.63,
-   "sma200": 284.63,
-   "score": 85,
-   "signal": "BUY",
-   "stop_loss": 285.83,
-   "target": 334.02,
-   "reasons": [
-    "Price above 50-day average",
-    "50-day above 200-day average (uptrend)",
-    "3-month move +13.8%",
-    "RSI 58 (healthy)"
-   ],
-   "history": {
-    "signals": 237,
-    "hit_rate": 0.47257383966244726,
-    "avg_return": 0.017137940350258108,
-    "base_hit_rate": 0.4321608040201005,
-    "base_avg_return": 0.004722918575849819
-   }
-  },
-  {
-   "symbol": "AXISBANK",
-   "price": 1401.1,
-   "atr": 29.31,
-   "sma50": 1341.16,
-   "sma200": 1291.54,
-   "score": 83,
-   "signal": "BUY",
-   "stop_loss": 1313.16,
-   "target": 1547.66,
-   "reasons": [
-    "Price above 50-day average",
-    "50-day above 200-day average (uptrend)",
-    "3-month move +12.1%",
-    "RSI 51 (healthy)"
-   ],
-   "history": {
-    "signals": 409,
-    "hit_rate": 0.5061124694376528,
-    "avg_return": 0.00014235667833359286,
-    "base_hit_rate": 0.5839195979899497,
-    "base_avg_return": 0.022217395795288666
-   }
-  },
-  {
-   "symbol": "EICHERMOT",
-   "price": 8404.0,
-   "atr": 167.15,
-   "sma50": 7783.94,
-   "sma200": 7447.89,
-   "score": 83,
-   "signal": "BUY",
-   "stop_loss": 7902.54,
-   "target": 9239.77,
-   "reasons": [
-    "Price above 50-day average",
-    "50-day above 200-day average (uptrend)",
-    "3-month move +11.9%",
-    "RSI 65 (healthy)"
-   ],
-   "history": {
-    "signals": 469,
-    "hit_rate": 0.6076759061833689,
-    "avg_return": 0.02642724947560014,
-    "base_hit_rate": 0.6703517587939698,
-    "base_avg_return": 0.04051432128516778
+    "base_avg_return": 0.014254735403975543
    }
   },
   {
    "symbol": "CIPLA",
-   "price": 1564.5,
-   "atr": 36.15,
-   "sma50": 1421.95,
-   "sma200": 1378.3,
-   "score": 81,
+   "price": 1536.6,
+   "atr": 36.08,
+   "sma50": 1426.45,
+   "sma200": 1379.29,
+   "score": 88,
    "signal": "BUY",
-   "stop_loss": 1456.05,
-   "target": 1745.25,
+   "stop_loss": 1428.36,
+   "target": 1717.01,
    "reasons": [
     "Price above 50-day average",
     "50-day above 200-day average (uptrend)",
-    "3-month move +12.9%",
-    "RSI 65 (healthy)"
+    "3-month move +11.0%",
+    "RSI 59 (healthy)"
    ],
    "history": {
-    "signals": 326,
-    "hit_rate": 0.43558282208588955,
-    "avg_return": 0.014859103641227226,
+    "signals": 325,
+    "hit_rate": 0.4338461538461538,
+    "avg_return": 0.014900793202689788,
     "base_hit_rate": 0.5386934673366834,
-    "base_avg_return": 0.016013779663454325
-   }
-  },
-  {
-   "symbol": "LT",
-   "price": 4285.4,
-   "atr": 73.07,
-   "sma50": 4025.92,
-   "sma200": 3940.31,
-   "score": 81,
-   "signal": "BUY",
-   "stop_loss": 4066.19,
-   "target": 4650.75,
-   "reasons": [
-    "Price above 50-day average",
-    "50-day above 200-day average (uptrend)",
-    "3-month move +9.7%",
-    "RSI 63 (healthy)"
-   ],
-   "history": {
-    "signals": 506,
-    "hit_rate": 0.6264822134387352,
-    "avg_return": 0.029917935744826603,
-    "base_hit_rate": 0.6623115577889447,
-    "base_avg_return": 0.03485684663530238
-   }
-  },
-  {
-   "symbol": "TECHM",
-   "price": 924.1,
-   "atr": 28.1,
-   "sma50": 901.45,
-   "sma200": 772.33,
-   "score": 80,
-   "signal": "BUY",
-   "stop_loss": 839.79,
-   "target": 1064.62,
-   "reasons": [
-    "Price above 50-day average",
-    "50-day above 200-day average (uptrend)",
-    "3-month move +19.6%",
-    "RSI 49"
-   ],
-   "history": {
-    "signals": 343,
-    "hit_rate": 0.49271137026239065,
-    "avg_return": 0.0036888648832784274,
-    "base_hit_rate": 0.6080402010050251,
-    "base_avg_return": 0.03402554968729886
-   }
-  },
-  {
-   "symbol": "TRENT",
-   "price": 3203.5,
-   "atr": 90.39,
-   "sma50": 3126.38,
-   "sma200": 2883.35,
-   "score": 80,
-   "signal": "BUY",
-   "stop_loss": 2932.34,
-   "target": 3655.43,
-   "reasons": [
-    "Price above 50-day average",
-    "50-day above 200-day average (uptrend)",
-    "3-month move +13.8%",
-    "RSI 49"
-   ],
-   "history": {
-    "signals": 316,
-    "hit_rate": 0.7531645569620253,
-    "avg_return": 0.14773070445814332,
-    "base_hit_rate": 0.6020100502512563,
-    "base_avg_return": 0.05111542433864647
-   }
-  },
-  {
-   "symbol": "BAJFINANCE",
-   "price": 1087.0,
-   "atr": 28.79,
-   "sma50": 1043.04,
-   "sma200": 990.06,
-   "score": 79,
-   "signal": "BUY",
-   "stop_loss": 1000.63,
-   "target": 1230.96,
-   "reasons": [
-    "Price above 50-day average",
-    "50-day above 200-day average (uptrend)",
-    "3-month move +6.4%",
-    "RSI 53 (healthy)"
-   ],
-   "history": {
-    "signals": 262,
-    "hit_rate": 0.49236641221374045,
-    "avg_return": -0.006349021503187945,
-    "base_hit_rate": 0.5668341708542713,
-    "base_avg_return": 0.023445391606138934
+    "base_avg_return": 0.01616164174128455
    }
   },
   {
    "symbol": "HDFCBANK",
-   "price": 865.0,
-   "atr": 16.72,
-   "sma50": 797.52,
-   "sma200": 768.43,
-   "score": 79,
+   "price": 859.8,
+   "atr": 16.31,
+   "sma50": 800.62,
+   "sma200": 768.4,
+   "score": 87,
    "signal": "BUY",
-   "stop_loss": 814.83,
-   "target": 948.61,
+   "stop_loss": 810.86,
+   "target": 941.37,
    "reasons": [
     "Price above 50-day average",
     "50-day above 200-day average (uptrend)",
-    "3-month move +17.0%",
-    "RSI 60 (healthy)"
+    "3-month move +16.4%",
+    "RSI 56 (healthy)"
    ],
    "history": {
     "signals": 337,
     "hit_rate": 0.5192878338278932,
-    "avg_return": -0.0059884219304828365,
+    "avg_return": -0.005988420386791081,
     "base_hit_rate": 0.5577889447236181,
-    "base_avg_return": 0.007622530439252391
-   }
-  },
-  {
-   "symbol": "M&M",
-   "price": 3504.6,
-   "atr": 76.98,
-   "sma50": 3238.48,
-   "sma200": 3161.14,
-   "score": 78,
-   "signal": "BUY",
-   "stop_loss": 3273.65,
-   "target": 3889.52,
-   "reasons": [
-    "Price above 50-day average",
-    "50-day above 200-day average (uptrend)",
-    "3-month move +14.7%",
-    "RSI 61 (healthy)"
-   ],
-   "history": {
-    "signals": 429,
-    "hit_rate": 0.6317016317016317,
-    "avg_return": 0.044586514482949736,
-    "base_hit_rate": 0.6673366834170854,
-    "base_avg_return": 0.04877566441166752
-   }
-  },
-  {
-   "symbol": "TCS",
-   "price": 2500.0,
-   "atr": 71.21,
-   "sma50": 2496.84,
-   "sma200": 2326.94,
-   "score": 78,
-   "signal": "BUY",
-   "stop_loss": 2286.38,
-   "target": 2856.03,
-   "reasons": [
-    "Price above 50-day average",
-    "50-day above 200-day average (uptrend)",
-    "3-month move +18.1%",
-    "RSI 46"
-   ],
-   "history": {
-    "signals": 237,
-    "hit_rate": 0.45569620253164556,
-    "avg_return": -0.015794634698340557,
-    "base_hit_rate": 0.5155778894472361,
-    "base_avg_return": -0.00110712502192007
+    "base_avg_return": 0.007694769119105284
    }
   },
   {
    "symbol": "TATACONSUM",
-   "price": 1159.7,
-   "atr": 27.21,
-   "sma50": 1084.34,
-   "sma200": 1085.34,
-   "score": 77,
+   "price": 1140.0,
+   "atr": 27.41,
+   "sma50": 1087.97,
+   "sma200": 1085.46,
+   "score": 87,
    "signal": "BUY",
-   "stop_loss": 1078.08,
-   "target": 1295.73,
+   "stop_loss": 1057.76,
+   "target": 1277.06,
    "reasons": [
     "Price above 50-day average",
-    "50-day below 200-day average (downtrend)",
-    "3-month move +15.9%",
-    "RSI 58 (healthy)"
+    "50-day above 200-day average (uptrend)",
+    "3-month move +15.8%",
+    "RSI 53 (healthy)"
    ],
    "history": {
     "signals": 363,
     "hit_rate": 0.5206611570247934,
-    "avg_return": 0.008176327970102494,
+    "avg_return": 0.008176325926356635,
     "base_hit_rate": 0.5688442211055277,
-    "base_avg_return": 0.020707247135435824
+    "base_avg_return": 0.020824177777502603
+   }
+  },
+  {
+   "symbol": "EICHERMOT",
+   "price": 8335.0,
+   "atr": 161.79,
+   "sma50": 7808.26,
+   "sma200": 7450.84,
+   "score": 84,
+   "signal": "BUY",
+   "stop_loss": 7849.64,
+   "target": 9143.93,
+   "reasons": [
+    "Price above 50-day average",
+    "50-day above 200-day average (uptrend)",
+    "3-month move +12.2%",
+    "RSI 60 (healthy)"
+   ],
+   "history": {
+    "signals": 468,
+    "hit_rate": 0.6089743589743589,
+    "avg_return": 0.026573433903812463,
+    "base_hit_rate": 0.671356783919598,
+    "base_avg_return": 0.040737014020978075
+   }
+  },
+  {
+   "symbol": "M&M",
+   "price": 3442.0,
+   "atr": 76.94,
+   "sma50": 3251.06,
+   "sma200": 3161.85,
+   "score": 84,
+   "signal": "BUY",
+   "stop_loss": 3211.19,
+   "target": 3826.68,
+   "reasons": [
+    "Price above 50-day average",
+    "50-day above 200-day average (uptrend)",
+    "3-month move +13.1%",
+    "RSI 53 (healthy)"
+   ],
+   "history": {
+    "signals": 429,
+    "hit_rate": 0.6317016317016317,
+    "avg_return": 0.04458651493571834,
+    "base_hit_rate": 0.6673366834170854,
+    "base_avg_return": 0.048951125712457084
+   }
+  },
+  {
+   "symbol": "ETERNAL",
+   "price": 407.15,
+   "atr": 9.8,
+   "sma50": 364.7,
+   "sma200": 299.38,
+   "score": 81,
+   "signal": "BUY",
+   "stop_loss": 377.74,
+   "target": 456.17,
+   "reasons": [
+    "Price above 50-day average",
+    "50-day above 200-day average (uptrend)",
+    "3-month move +19.0%",
+    "RSI 63 (healthy)"
+   ],
+   "history": {
+    "signals": 494,
+    "hit_rate": 0.7793522267206477,
+    "avg_return": 0.11356693960958,
+    "base_hit_rate": 0.7025125628140704,
+    "base_avg_return": 0.08914275273471345
+   }
+  },
+  {
+   "symbol": "LT",
+   "price": 4220.0,
+   "atr": 73.44,
+   "sma50": 4037.77,
+   "sma200": 3941.27,
+   "score": 81,
+   "signal": "BUY",
+   "stop_loss": 3999.67,
+   "target": 4587.22,
+   "reasons": [
+    "Price above 50-day average",
+    "50-day above 200-day average (uptrend)",
+    "3-month move +9.1%",
+    "RSI 55 (healthy)"
+   ],
+   "history": {
+    "signals": 505,
+    "hit_rate": 0.6257425742574257,
+    "avg_return": 0.029706093345096912,
+    "base_hit_rate": 0.6623115577889447,
+    "base_avg_return": 0.034877164233413305
+   }
+  },
+  {
+   "symbol": "APOLLOHOSP",
+   "price": 9457.5,
+   "atr": 179.91,
+   "sma50": 8775.9,
+   "sma200": 8422.43,
+   "score": 79,
+   "signal": "BUY",
+   "stop_loss": 8917.78,
+   "target": 10357.03,
+   "reasons": [
+    "Price above 50-day average",
+    "50-day above 200-day average (uptrend)",
+    "3-month move +7.0%",
+    "RSI 60 (healthy)"
+   ],
+   "history": {
+    "signals": 479,
+    "hit_rate": 0.5532359081419624,
+    "avg_return": 0.011729554691519805,
+    "base_hit_rate": 0.6492462311557788,
+    "base_avg_return": 0.03265795379664318
+   }
+  },
+  {
+   "symbol": "SUNPHARMA",
+   "price": 2130.5,
+   "atr": 44.2,
+   "sma50": 1889.86,
+   "sma200": 1851.9,
+   "score": 78,
+   "signal": "BUY",
+   "stop_loss": 1997.9,
+   "target": 2351.5,
+   "reasons": [
+    "Price above 50-day average",
+    "50-day above 200-day average (uptrend)",
+    "3-month move +15.4%",
+    "RSI 70"
+   ],
+   "history": {
+    "signals": 329,
+    "hit_rate": 0.5653495440729484,
+    "avg_return": 0.02915565583067335,
+    "base_hit_rate": 0.6030150753768844,
+    "base_avg_return": 0.03199822286172756
+   }
+  },
+  {
+   "symbol": "AXISBANK",
+   "price": 1393.3,
+   "atr": 28.24,
+   "sma50": 1343.97,
+   "sma200": 1291.65,
+   "score": 73,
+   "signal": "BUY",
+   "stop_loss": 1308.58,
+   "target": 1534.5,
+   "reasons": [
+    "Price above 50-day average",
+    "50-day above 200-day average (uptrend)",
+    "3-month move +12.1%",
+    "RSI 49"
+   ],
+   "history": {
+    "signals": 408,
+    "hit_rate": 0.5049019607843137,
+    "avg_return": -0.0002691739908362818,
+    "base_hit_rate": 0.5839195979899497,
+    "base_avg_return": 0.02219362414900082
+   }
+  },
+  {
+   "symbol": "GRASIM",
+   "price": 3123.4,
+   "atr": 69.76,
+   "sma50": 3065.2,
+   "sma200": 3030.6,
+   "score": 73,
+   "signal": "BUY",
+   "stop_loss": 2914.12,
+   "target": 3472.2,
+   "reasons": [
+    "Price above 50-day average",
+    "50-day above 200-day average (uptrend)",
+    "3-month move -0.2%",
+    "RSI 52 (healthy)"
+   ],
+   "history": {
+    "signals": 502,
+    "hit_rate": 0.6892430278884463,
+    "avg_return": 0.024497358618059486,
+    "base_hit_rate": 0.6623115577889447,
+    "base_avg_return": 0.027744449304171463
+   }
+  },
+  {
+   "symbol": "ITC",
+   "price": 296.5,
+   "atr": 6.23,
+   "sma50": 287.4,
+   "sma200": 284.58,
+   "score": 73,
+   "signal": "BUY",
+   "stop_loss": 277.82,
+   "target": 327.63,
+   "reasons": [
+    "Price above 50-day average",
+    "50-day above 200-day average (uptrend)",
+    "3-month move +11.6%",
+    "RSI 48"
+   ],
+   "history": {
+    "signals": 236,
+    "hit_rate": 0.4703389830508475,
+    "avg_return": 0.01701158914716802,
+    "base_hit_rate": 0.4321608040201005,
+    "base_avg_return": 0.004826150377772652
+   }
+  },
+  {
+   "symbol": "SBIN",
+   "price": 1092.0,
+   "atr": 23.96,
+   "sma50": 1062.31,
+   "sma200": 1032.53,
+   "score": 72,
+   "signal": "BUY",
+   "stop_loss": 1020.13,
+   "target": 1211.78,
+   "reasons": [
+    "Price above 50-day average",
+    "50-day above 200-day average (uptrend)",
+    "3-month move +10.6%",
+    "RSI 48"
+   ],
+   "history": {
+    "signals": 467,
+    "hit_rate": 0.5867237687366167,
+    "avg_return": 0.026546649063608548,
+    "base_hit_rate": 0.6251256281407035,
+    "base_avg_return": 0.032811977815109875
+   }
+  },
+  {
+   "symbol": "TITAN",
+   "price": 4776.0,
+   "atr": 111.07,
+   "sma50": 4658.43,
+   "sma200": 4546.61,
+   "score": 71,
+   "signal": "BUY",
+   "stop_loss": 4442.8,
+   "target": 5331.34,
+   "reasons": [
+    "Price above 50-day average",
+    "50-day above 200-day average (uptrend)",
+    "3-month move -3.1%",
+    "RSI 53 (healthy)"
+   ],
+   "history": {
+    "signals": 388,
+    "hit_rate": 0.6572164948453608,
+    "avg_return": 0.02406178181010347,
+    "base_hit_rate": 0.6381909547738693,
+    "base_avg_return": 0.028407181999874305
+   }
+  },
+  {
+   "symbol": "BAJFINANCE",
+   "price": 1075.0,
+   "atr": 28.06,
+   "sma50": 1045.4,
+   "sma200": 990.58,
+   "score": 69,
+   "signal": "WATCH",
+   "stop_loss": 990.81,
+   "target": 1215.32,
+   "reasons": [
+    "Price above 50-day average",
+    "50-day above 200-day average (uptrend)",
+    "3-month move +6.6%",
+    "RSI 50"
+   ],
+   "history": {
+    "signals": 262,
+    "hit_rate": 0.49236641221374045,
+    "avg_return": -0.006349020638706927,
+    "base_hit_rate": 0.5678391959798995,
+    "base_avg_return": 0.02368769881499032
+   }
+  },
+  {
+   "symbol": "JSWSTEEL",
+   "price": 1309.4,
+   "atr": 26.05,
+   "sma50": 1299.22,
+   "sma200": 1261.51,
+   "score": 66,
+   "signal": "WATCH",
+   "stop_loss": 1231.25,
+   "target": 1439.65,
+   "reasons": [
+    "Price above 50-day average",
+    "50-day above 200-day average (uptrend)",
+    "3-month move +3.3%",
+    "RSI 49"
+   ],
+   "history": {
+    "signals": 511,
+    "hit_rate": 0.5048923679060665,
+    "avg_return": 0.0048634166460417155,
+    "base_hit_rate": 0.6472361809045226,
+    "base_avg_return": 0.030204455008550145
+   }
+  },
+  {
+   "symbol": "POWERGRID",
+   "price": 267.8,
+   "atr": 5.5,
+   "sma50": 260.45,
+   "sma200": 276.59,
+   "score": 65,
+   "signal": "WATCH",
+   "stop_loss": 251.3,
+   "target": 295.3,
+   "reasons": [
+    "Price above 50-day average",
+    "50-day below 200-day average (downtrend)",
+    "3-month move +1.9%",
+    "RSI 54 (healthy)"
+   ],
+   "history": {
+    "signals": 418,
+    "hit_rate": 0.777511961722488,
+    "avg_return": 0.06518118227404865,
+    "base_hit_rate": 0.5879396984924623,
+    "base_avg_return": 0.031217332972282973
+   }
+  },
+  {
+   "symbol": "HINDUNILVR",
+   "price": 2125.0,
+   "atr": 47.12,
+   "sma50": 2031.43,
+   "sma200": 2068.86,
+   "score": 62,
+   "signal": "WATCH",
+   "stop_loss": 1983.64,
+   "target": 2360.6,
+   "reasons": [
+    "Price above 50-day average",
+    "50-day below 200-day average (downtrend)",
+    "3-month move +10.9%",
+    "RSI 49"
+   ],
+   "history": {
+    "signals": 189,
+    "hit_rate": 0.291005291005291,
+    "avg_return": -0.032233134931077136,
+    "base_hit_rate": 0.44321608040201005,
+    "base_avg_return": -0.003212196963497494
+   }
+  },
+  {
+   "symbol": "MARUTI",
+   "price": 13231.0,
+   "atr": 288.42,
+   "sma50": 12802.86,
+   "sma200": 13033.17,
+   "score": 60,
+   "signal": "WATCH",
+   "stop_loss": 12365.73,
+   "target": 14673.11,
+   "reasons": [
+    "Price above 50-day average",
+    "50-day below 200-day average (downtrend)",
+    "3-month move +8.5%",
+    "RSI 45"
+   ],
+   "history": {
+    "signals": 324,
+    "hit_rate": 0.49074074074074076,
+    "avg_return": 0.002699326294020082,
+    "base_hit_rate": 0.5959798994974874,
+    "base_avg_return": 0.022516772103246995
+   }
+  },
+  {
+   "symbol": "MAXHEALTH",
+   "price": 1095.2,
+   "atr": 30.85,
+   "sma50": 990.42,
+   "sma200": 1014.93,
+   "score": 58,
+   "signal": "WATCH",
+   "stop_loss": 1002.66,
+   "target": 1249.43,
+   "reasons": [
+    "Price above 50-day average",
+    "50-day below 200-day average (downtrend)",
+    "3-month move +3.7%",
+    "RSI 56 (healthy)"
+   ],
+   "history": {
+    "signals": 453,
+    "hit_rate": 0.6004415011037527,
+    "avg_return": 0.041515666722723554,
+    "base_hit_rate": 0.6211055276381909,
+    "base_avg_return": 0.042501971705224156
+   }
+  },
+  {
+   "symbol": "HDFCLIFE",
+   "price": 583.15,
+   "atr": 13.85,
+   "sma50": 569.41,
+   "sma200": 574.12,
+   "score": 57,
+   "signal": "WATCH",
+   "stop_loss": 541.61,
+   "target": 652.38,
+   "reasons": [
+    "Price above 50-day average",
+    "50-day below 200-day average (downtrend)",
+    "3-month move +4.3%",
+    "RSI 49"
+   ],
+   "history": {
+    "signals": 222,
+    "hit_rate": 0.3063063063063063,
+    "avg_return": -0.03628386751841623,
+    "base_hit_rate": 0.48040201005025124,
+    "base_avg_return": 0.007607240831231246
+   }
+  },
+  {
+   "symbol": "BEL",
+   "price": 412.4,
+   "atr": 9.26,
+   "sma50": 399.45,
+   "sma200": 411.1,
+   "score": 56,
+   "signal": "WATCH",
+   "stop_loss": 384.63,
+   "target": 458.68,
+   "reasons": [
+    "Price above 50-day average",
+    "50-day below 200-day average (downtrend)",
+    "3-month move +3.6%",
+    "RSI 48"
+   ],
+   "history": {
+    "signals": 374,
+    "hit_rate": 0.5882352941176471,
+    "avg_return": 0.07781815951359612,
+    "base_hit_rate": 0.5949748743718593,
+    "base_avg_return": 0.06832637975838647
+   }
+  },
+  {
+   "symbol": "TCS",
+   "price": 2474.9,
+   "atr": 69.88,
+   "sma50": 2504.06,
+   "sma200": 2326.56,
+   "score": 56,
+   "signal": "WATCH",
+   "stop_loss": 2265.25,
+   "target": 2824.32,
+   "reasons": [
+    "Price below 50-day average (weak)",
+    "50-day above 200-day average (uptrend)",
+    "3-month move +18.2%",
+    "RSI 44"
+   ],
+   "history": {
+    "signals": 237,
+    "hit_rate": 0.45569620253164556,
+    "avg_return": -0.015794636281053844,
+    "base_hit_rate": 0.5145728643216081,
+    "base_avg_return": -0.0012067944340631658
+   }
+  },
+  {
+   "symbol": "DRREDDY",
+   "price": 1329.5,
+   "atr": 33.93,
+   "sma50": 1352.36,
+   "sma200": 1267.84,
+   "score": 54,
+   "signal": "WATCH",
+   "stop_loss": 1227.71,
+   "target": 1499.15,
+   "reasons": [
+    "Price below 50-day average (weak)",
+    "50-day above 200-day average (uptrend)",
+    "3-month move +9.8%",
+    "RSI 42"
+   ],
+   "history": {
+    "signals": 290,
+    "hit_rate": 0.4379310344827586,
+    "avg_return": -0.00223455416524172,
+    "base_hit_rate": 0.5909547738693467,
+    "base_avg_return": 0.02311313413194528
+   }
+  },
+  {
+   "symbol": "TECHM",
+   "price": 890.7,
+   "atr": 28.76,
+   "sma50": 904.68,
+   "sma200": 773.53,
+   "score": 54,
+   "signal": "WATCH",
+   "stop_loss": 804.43,
+   "target": 1034.49,
+   "reasons": [
+    "Price below 50-day average (weak)",
+    "50-day above 200-day average (uptrend)",
+    "3-month move +15.8%",
+    "RSI 42"
+   ],
+   "history": {
+    "signals": 344,
+    "hit_rate": 0.49127906976744184,
+    "avg_return": 0.0036641755923738054,
+    "base_hit_rate": 0.607035175879397,
+    "base_avg_return": 0.033973207356190034
+   }
+  },
+  {
+   "symbol": "BAJAJFINSV",
+   "price": 1823.7,
+   "atr": 40.03,
+   "sma50": 1803.29,
+   "sma200": 1825.37,
+   "score": 53,
+   "signal": "WATCH",
+   "stop_loss": 1703.61,
+   "target": 2023.85,
+   "reasons": [
+    "Price above 50-day average",
+    "50-day below 200-day average (downtrend)",
+    "3-month move +0.0%",
+    "RSI 47"
+   ],
+   "history": {
+    "signals": 296,
+    "hit_rate": 0.35135135135135137,
+    "avg_return": -0.022080078535567225,
+    "base_hit_rate": 0.5316582914572864,
+    "base_avg_return": 0.00786542760597192
+   }
+  },
+  {
+   "symbol": "HCLTECH",
+   "price": 1394.0,
+   "atr": 45.78,
+   "sma50": 1422.68,
+   "sma200": 1280.17,
+   "score": 50,
+   "signal": "WATCH",
+   "stop_loss": 1256.65,
+   "target": 1622.92,
+   "reasons": [
+    "Price below 50-day average (weak)",
+    "50-day above 200-day average (uptrend)",
+    "3-month move +10.7%",
+    "RSI 43"
+   ],
+   "history": {
+    "signals": 383,
+    "hit_rate": 0.5691906005221932,
+    "avg_return": 0.007889780891244917,
+    "base_hit_rate": 0.6160804020100502,
+    "base_avg_return": 0.02593058278505121
+   }
+  },
+  {
+   "symbol": "ULTRACEMCO",
+   "price": 11797.0,
+   "atr": 255.95,
+   "sma50": 11903.98,
+   "sma200": 11437.44,
+   "score": 47,
+   "signal": "AVOID",
+   "stop_loss": 11029.14,
+   "target": 13076.77,
+   "reasons": [
+    "Price below 50-day average (weak)",
+    "50-day above 200-day average (uptrend)",
+    "3-month move +7.2%",
+    "RSI 42"
+   ],
+   "history": {
+    "signals": 416,
+    "hit_rate": 0.5769230769230769,
+    "avg_return": 0.01931268299581373,
+    "base_hit_rate": 0.614070351758794,
+    "base_avg_return": 0.02885877548310262
    }
   },
   {
    "symbol": "INDIGO",
-   "price": 5412.5,
-   "atr": 137.31,
-   "sma50": 5311.15,
-   "sma200": 4922.32,
-   "score": 76,
-   "signal": "BUY",
-   "stop_loss": 5000.56,
-   "target": 6099.07,
+   "price": 5300.0,
+   "atr": 144.11,
+   "sma50": 5321.25,
+   "sma200": 4926.21,
+   "score": 41,
+   "signal": "AVOID",
+   "stop_loss": 4867.66,
+   "target": 6020.57,
    "reasons": [
-    "Price above 50-day average",
+    "Price below 50-day average (weak)",
     "50-day above 200-day average (uptrend)",
-    "3-month move +9.5%",
-    "RSI 43"
+    "3-month move +5.4%",
+    "RSI 38"
    ],
    "history": {
     "signals": 401,
     "hit_rate": 0.57356608478803,
     "avg_return": 0.038455831693099025,
     "base_hit_rate": 0.6351758793969849,
-    "base_avg_return": 0.05393876164222556
-   }
-  },
-  {
-   "symbol": "HCLTECH",
-   "price": 1425.0,
-   "atr": 45.86,
-   "sma50": 1419.04,
-   "sma200": 1279.8,
-   "score": 74,
-   "signal": "BUY",
-   "stop_loss": 1287.42,
-   "target": 1654.3,
-   "reasons": [
-    "Price above 50-day average",
-    "50-day above 200-day average (uptrend)",
-    "3-month move +12.2%",
-    "RSI 47"
-   ],
-   "history": {
-    "signals": 383,
-    "hit_rate": 0.5691906005221932,
-    "avg_return": 0.007889772103726947,
-    "base_hit_rate": 0.6170854271356784,
-    "base_avg_return": 0.026059410459286128
-   }
-  },
-  {
-   "symbol": "TITAN",
-   "price": 4845.0,
-   "atr": 112.47,
-   "sma50": 4650.91,
-   "sma200": 4544.01,
-   "score": 73,
-   "signal": "BUY",
-   "stop_loss": 4507.58,
-   "target": 5407.37,
-   "reasons": [
-    "Price above 50-day average",
-    "50-day above 200-day average (uptrend)",
-    "3-month move -0.6%",
-    "RSI 58 (healthy)"
-   ],
-   "history": {
-    "signals": 389,
-    "hit_rate": 0.6555269922879178,
-    "avg_return": 0.023955353109325717,
-    "base_hit_rate": 0.6371859296482412,
-    "base_avg_return": 0.0282784249825908
-   }
-  },
-  {
-   "symbol": "ETERNAL",
-   "price": 410.5,
-   "atr": 10.03,
-   "sma50": 363.02,
-   "sma200": 298.56,
-   "score": 72,
-   "signal": "BUY",
-   "stop_loss": 380.4,
-   "target": 460.67,
-   "reasons": [
-    "Price above 50-day average",
-    "50-day above 200-day average (uptrend)",
-    "3-month move +22.2%",
-    "RSI 66"
-   ],
-   "history": {
-    "signals": 495,
-    "hit_rate": 0.7797979797979798,
-    "avg_return": 0.11336444742733434,
-    "base_hit_rate": 0.7025125628140704,
-    "base_avg_return": 0.08887196587881153
-   }
-  },
-  {
-   "symbol": "MARUTI",
-   "price": 13450.0,
-   "atr": 287.53,
-   "sma50": 12764.54,
-   "sma200": 13038.24,
-   "score": 72,
-   "signal": "BUY",
-   "stop_loss": 12587.41,
-   "target": 14887.66,
-   "reasons": [
-    "Price above 50-day average",
-    "50-day below 200-day average (downtrend)",
-    "3-month move +10.7%",
-    "RSI 52 (healthy)"
-   ],
-   "history": {
-    "signals": 324,
-    "hit_rate": 0.49074074074074076,
-    "avg_return": 0.00269932387355021,
-    "base_hit_rate": 0.5949748743718593,
-    "base_avg_return": 0.022330068763991965
-   }
-  },
-  {
-   "symbol": "APOLLOHOSP",
-   "price": 9484.5,
-   "atr": 177.71,
-   "sma50": 8742.25,
-   "sma200": 8414.06,
-   "score": 71,
-   "signal": "BUY",
-   "stop_loss": 8951.38,
-   "target": 10373.04,
-   "reasons": [
-    "Price above 50-day average",
-    "50-day above 200-day average (uptrend)",
-    "3-month move +6.4%",
-    "RSI 62 (healthy)"
-   ],
-   "history": {
-    "signals": 479,
-    "hit_rate": 0.5532359081419624,
-    "avg_return": 0.011729552387190931,
-    "base_hit_rate": 0.6492462311557788,
-    "base_avg_return": 0.032525202210712936
-   }
-  },
-  {
-   "symbol": "SBIN",
-   "price": 1091.8,
-   "atr": 24.98,
-   "sma50": 1059.29,
-   "sma200": 1032.91,
-   "score": 71,
-   "signal": "BUY",
-   "stop_loss": 1016.87,
-   "target": 1216.68,
-   "reasons": [
-    "Price above 50-day average",
-    "50-day above 200-day average (uptrend)",
-    "3-month move +9.6%",
-    "RSI 48"
-   ],
-   "history": {
-    "signals": 467,
-    "hit_rate": 0.5867237687366167,
-    "avg_return": 0.026546652188388916,
-    "base_hit_rate": 0.6251256281407035,
-    "base_avg_return": 0.03282829362350187
-   }
-  },
-  {
-   "symbol": "ULTRACEMCO",
-   "price": 11930.0,
-   "atr": 258.03,
-   "sma50": 11878.44,
-   "sma200": 11439.81,
-   "score": 70,
-   "signal": "BUY",
-   "stop_loss": 11155.92,
-   "target": 13220.14,
-   "reasons": [
-    "Price above 50-day average",
-    "50-day above 200-day average (uptrend)",
-    "3-month move +7.5%",
-    "RSI 46"
-   ],
-   "history": {
-    "signals": 416,
-    "hit_rate": 0.5769230769230769,
-    "avg_return": 0.019312681573674582,
-    "base_hit_rate": 0.614070351758794,
-    "base_avg_return": 0.028961264005999406
-   }
-  },
-  {
-   "symbol": "BEL",
-   "price": 423.95,
-   "atr": 8.58,
-   "sma50": 398.68,
-   "sma200": 411.3,
-   "score": 69,
-   "signal": "WATCH",
-   "stop_loss": 398.2,
-   "target": 466.87,
-   "reasons": [
-    "Price above 50-day average",
-    "50-day below 200-day average (downtrend)",
-    "3-month move +6.4%",
-    "RSI 60 (healthy)"
-   ],
-   "history": {
-    "signals": 375,
-    "hit_rate": 0.5893333333333334,
-    "avg_return": 0.07765971254093805,
-    "base_hit_rate": 0.5949748743718593,
-    "base_avg_return": 0.06820494853866223
-   }
-  },
-  {
-   "symbol": "SUNPHARMA",
-   "price": 2154.0,
-   "atr": 45.28,
-   "sma50": 1882.45,
-   "sma200": 1849.99,
-   "score": 68,
-   "signal": "WATCH",
-   "stop_loss": 2018.17,
-   "target": 2380.38,
-   "reasons": [
-    "Price above 50-day average",
-    "50-day above 200-day average (uptrend)",
-    "3-month move +15.3%",
-    "RSI 74"
-   ],
-   "history": {
-    "signals": 330,
-    "hit_rate": 0.5666666666666667,
-    "avg_return": 0.029191307489971192,
-    "base_hit_rate": 0.6030150753768844,
-    "base_avg_return": 0.031819425986110844
-   }
-  },
-  {
-   "symbol": "HDFCLIFE",
-   "price": 587.3,
-   "atr": 14.16,
-   "sma50": 568.94,
-   "sma200": 574.73,
-   "score": 67,
-   "signal": "WATCH",
-   "stop_loss": 544.83,
-   "target": 658.09,
-   "reasons": [
-    "Price above 50-day average",
-    "50-day below 200-day average (downtrend)",
-    "3-month move +5.0%",
-    "RSI 51 (healthy)"
-   ],
-   "history": {
-    "signals": 222,
-    "hit_rate": 0.3063063063063063,
-    "avg_return": -0.036283867593485286,
-    "base_hit_rate": 0.48040201005025124,
-    "base_avg_return": 0.007599658463740217
-   }
-  },
-  {
-   "symbol": "HINDUNILVR",
-   "price": 2189.0,
-   "atr": 45.1,
-   "sma50": 2025.0,
-   "sma200": 2069.61,
-   "score": 67,
-   "signal": "WATCH",
-   "stop_loss": 2053.7,
-   "target": 2414.49,
-   "reasons": [
-    "Price above 50-day average",
-    "50-day below 200-day average (downtrend)",
-    "3-month move +13.5%",
-    "RSI 60 (healthy)"
-   ],
-   "history": {
-    "signals": 189,
-    "hit_rate": 0.291005291005291,
-    "avg_return": -0.0322331340810488,
-    "base_hit_rate": 0.44321608040201005,
-    "base_avg_return": -0.0033420245299536975
-   }
-  },
-  {
-   "symbol": "JSWSTEEL",
-   "price": 1307.2,
-   "atr": 25.98,
-   "sma50": 1296.49,
-   "sma200": 1261.26,
-   "score": 66,
-   "signal": "WATCH",
-   "stop_loss": 1229.27,
-   "target": 1437.08,
-   "reasons": [
-    "Price above 50-day average",
-    "50-day above 200-day average (uptrend)",
-    "3-month move +3.0%",
-    "RSI 48"
-   ],
-   "history": {
-    "signals": 511,
-    "hit_rate": 0.5048923679060665,
-    "avg_return": 0.004863416951029474,
-    "base_hit_rate": 0.6472361809045226,
-    "base_avg_return": 0.030243201321351106
-   }
-  },
-  {
-   "symbol": "POWERGRID",
-   "price": 268.2,
-   "atr": 5.52,
-   "sma50": 260.02,
-   "sma200": 276.71,
-   "score": 65,
-   "signal": "WATCH",
-   "stop_loss": 251.63,
-   "target": 295.81,
-   "reasons": [
-    "Price above 50-day average",
-    "50-day below 200-day average (downtrend)",
-    "3-month move +2.0%",
-    "RSI 54 (healthy)"
-   ],
-   "history": {
-    "signals": 418,
-    "hit_rate": 0.777511961722488,
-    "avg_return": 0.06518117999534559,
-    "base_hit_rate": 0.5879396984924623,
-    "base_avg_return": 0.031149436454988636
-   }
-  },
-  {
-   "symbol": "GRASIM",
-   "price": 3103.0,
-   "atr": 71.37,
-   "sma50": 3059.89,
-   "sma200": 3028.83,
-   "score": 62,
-   "signal": "WATCH",
-   "stop_loss": 2888.88,
-   "target": 3459.87,
-   "reasons": [
-    "Price above 50-day average",
-    "50-day above 200-day average (uptrend)",
-    "3-month move -2.0%",
-    "RSI 50"
-   ],
-   "history": {
-    "signals": 503,
-    "hit_rate": 0.6898608349900597,
-    "avg_return": 0.024614145935400934,
-    "base_hit_rate": 0.6623115577889447,
-    "base_avg_return": 0.027748442349700045
-   }
-  },
-  {
-   "symbol": "MAXHEALTH",
-   "price": 1109.0,
-   "atr": 30.26,
-   "sma50": 985.84,
-   "sma200": 1014.87,
-   "score": 59,
-   "signal": "WATCH",
-   "stop_loss": 1018.23,
-   "target": 1260.29,
-   "reasons": [
-    "Price above 50-day average",
-    "50-day below 200-day average (downtrend)",
-    "3-month move +4.0%",
-    "RSI 60 (healthy)"
-   ],
-   "history": {
-    "signals": 454,
-    "hit_rate": 0.6013215859030837,
-    "avg_return": 0.04147134429531745,
-    "base_hit_rate": 0.6211055276381909,
-    "base_avg_return": 0.04217794137644709
-   }
-  },
-  {
-   "symbol": "DRREDDY",
-   "price": 1345.0,
-   "atr": 34.9,
-   "sma50": 1350.36,
-   "sma200": 1267.63,
-   "score": 57,
-   "signal": "WATCH",
-   "stop_loss": 1240.3,
-   "target": 1519.51,
-   "reasons": [
-    "Price below 50-day average (weak)",
-    "50-day above 200-day average (uptrend)",
-    "3-month move +12.2%",
-    "RSI 45"
-   ],
-   "history": {
-    "signals": 290,
-    "hit_rate": 0.4379310344827586,
-    "avg_return": -0.0022345551406874626,
-    "base_hit_rate": 0.5909547738693467,
-    "base_avg_return": 0.023082814075759427
-   }
-  },
-  {
-   "symbol": "ASIANPAINT",
-   "price": 2515.0,
-   "atr": 57.09,
-   "sma50": 2486.49,
-   "sma200": 2511.57,
-   "score": 56,
-   "signal": "WATCH",
-   "stop_loss": 2343.74,
-   "target": 2800.44,
-   "reasons": [
-    "Price above 50-day average",
-    "50-day below 200-day average (downtrend)",
-    "3-month move +3.3%",
-    "RSI 46"
-   ],
-   "history": {
-    "signals": 198,
-    "hit_rate": 0.2727272727272727,
-    "avg_return": -0.047336185542670585,
-    "base_hit_rate": 0.5085427135678392,
-    "base_avg_return": -0.0021212347844349754
-   }
-  },
-  {
-   "symbol": "WIPRO",
-   "price": 187.06,
-   "atr": 5.04,
-   "sma50": 190.61,
-   "sma200": 185.45,
-   "score": 53,
-   "signal": "WATCH",
-   "stop_loss": 171.95,
-   "target": 212.24,
-   "reasons": [
-    "Price below 50-day average (weak)",
-    "50-day above 200-day average (uptrend)",
-    "3-month move +13.7%",
-    "RSI 43"
-   ],
-   "history": {
-    "signals": 261,
-    "hit_rate": 0.5019157088122606,
-    "avg_return": -0.02227747200774402,
-    "base_hit_rate": 0.5457286432160804,
-    "base_avg_return": 0.007836442673591851
-   }
-  },
-  {
-   "symbol": "BAJAJFINSV",
-   "price": 1825.9,
-   "atr": 41.49,
-   "sma50": 1801.22,
-   "sma200": 1825.95,
-   "score": 52,
-   "signal": "WATCH",
-   "stop_loss": 1701.42,
-   "target": 2033.37,
-   "reasons": [
-    "Price above 50-day average",
-    "50-day below 200-day average (downtrend)",
-    "3-month move -1.3%",
-    "RSI 48"
-   ],
-   "history": {
-    "signals": 297,
-    "hit_rate": 0.3501683501683502,
-    "avg_return": -0.022171036106168208,
-    "base_hit_rate": 0.5306532663316583,
-    "base_avg_return": 0.007713639533606158
-   }
-  },
-  {
-   "symbol": "NTPC",
-   "price": 319.4,
-   "atr": 6.28,
-   "sma50": 316.69,
-   "sma200": 343.87,
-   "score": 52,
-   "signal": "WATCH",
-   "stop_loss": 300.56,
-   "target": 350.79,
-   "reasons": [
-    "Price above 50-day average",
-    "50-day below 200-day average (downtrend)",
-    "3-month move -1.2%",
-    "RSI 49"
-   ],
-   "history": {
-    "signals": 476,
-    "hit_rate": 0.6932773109243697,
-    "avg_return": 0.04923838527112203,
-    "base_hit_rate": 0.6492462311557788,
-    "base_avg_return": 0.037232578223700505
-   }
-  },
-  {
-   "symbol": "BHARTIARTL",
-   "price": 1990.0,
-   "atr": 41.95,
-   "sma50": 2018.69,
-   "sma200": 1891.04,
-   "score": 49,
-   "signal": "AVOID",
-   "stop_loss": 1864.14,
-   "target": 2199.76,
-   "reasons": [
-    "Price below 50-day average (weak)",
-    "50-day above 200-day average (uptrend)",
-    "3-month move +8.7%",
-    "RSI 42"
-   ],
-   "history": {
-    "signals": 530,
-    "hit_rate": 0.7603773584905661,
-    "avg_return": 0.052855214835002585,
-    "base_hit_rate": 0.7125628140703517,
-    "base_avg_return": 0.04330733108206151
-   }
-  },
-  {
-   "symbol": "INFY",
-   "price": 1106.0,
-   "atr": 33.05,
-   "sma50": 1139.4,
-   "sma200": 1119.66,
-   "score": 49,
-   "signal": "AVOID",
-   "stop_loss": 1006.85,
-   "target": 1271.25,
-   "reasons": [
-    "Price below 50-day average (weak)",
-    "50-day above 200-day average (uptrend)",
-    "3-month move +8.9%",
-    "RSI 42"
-   ],
-   "history": {
-    "signals": 245,
-    "hit_rate": 0.40408163265306124,
-    "avg_return": -0.04407151801894062,
-    "base_hit_rate": 0.5015075376884423,
-    "base_avg_return": -0.0009708743614938404
+    "base_avg_return": 0.053941751241281595
    }
   },
   {
    "symbol": "HINDALCO",
-   "price": 917.75,
-   "atr": 19.52,
-   "sma50": 914.32,
-   "sma200": 975.39,
-   "score": 38,
+   "price": 919.55,
+   "atr": 18.73,
+   "sma50": 915.06,
+   "sma200": 975.31,
+   "score": 39,
    "signal": "AVOID",
-   "stop_loss": 859.19,
-   "target": 1015.34,
+   "stop_loss": 863.37,
+   "target": 1013.19,
    "reasons": [
     "Price above 50-day average",
     "50-day below 200-day average (downtrend)",
-    "3-month move -6.5%",
-    "RSI 49"
+    "3-month move -5.5%",
+    "RSI 50"
    ],
    "history": {
     "signals": 413,
     "hit_rate": 0.6416464891041163,
-    "avg_return": 0.030249330053002777,
+    "avg_return": 0.030249328494922505,
     "base_hit_rate": 0.6492462311557788,
-    "base_avg_return": 0.03927561551964172
+    "base_avg_return": 0.03918763473587641
+   }
+  },
+  {
+   "symbol": "WIPRO",
+   "price": 182.13,
+   "atr": 5.11,
+   "sma50": 191.01,
+   "sma200": 185.37,
+   "score": 39,
+   "signal": "AVOID",
+   "stop_loss": 166.81,
+   "target": 207.67,
+   "reasons": [
+    "Price below 50-day average (weak)",
+    "50-day above 200-day average (uptrend)",
+    "3-month move +9.7%",
+    "RSI 37"
+   ],
+   "history": {
+    "signals": 261,
+    "hit_rate": 0.5019157088122606,
+    "avg_return": -0.02227747114586361,
+    "base_hit_rate": 0.5457286432160804,
+    "base_avg_return": 0.007820754473149002
+   }
+  },
+  {
+   "symbol": "INFY",
+   "price": 1083.5,
+   "atr": 32.87,
+   "sma50": 1141.12,
+   "sma200": 1118.91,
+   "score": 38,
+   "signal": "AVOID",
+   "stop_loss": 984.9,
+   "target": 1247.84,
+   "reasons": [
+    "Price below 50-day average (weak)",
+    "50-day above 200-day average (uptrend)",
+    "3-month move +7.7%",
+    "RSI 39"
+   ],
+   "history": {
+    "signals": 246,
+    "hit_rate": 0.4024390243902439,
+    "avg_return": -0.0440526017485218,
+    "base_hit_rate": 0.5005025125628141,
+    "base_avg_return": -0.0011234865512354344
    }
   },
   {
    "symbol": "NESTLEIND",
-   "price": 1294.1,
-   "atr": 27.02,
-   "sma50": 1276.86,
-   "sma200": 1356.08,
+   "price": 1281.5,
+   "atr": 26.41,
+   "sma50": 1276.0,
+   "sma200": 1356.12,
    "score": 38,
    "signal": "AVOID",
-   "stop_loss": 1213.04,
-   "target": 1429.2,
+   "stop_loss": 1202.27,
+   "target": 1413.56,
    "reasons": [
     "Price above 50-day average",
     "50-day below 200-day average (downtrend)",
-    "3-month move -6.6%",
-    "RSI 49"
+    "3-month move -6.0%",
+    "RSI 45"
    ],
    "history": {
     "signals": 405,
     "hit_rate": 0.4444444444444444,
-    "avg_return": -0.006825603845609991,
+    "avg_return": -0.006825608133506535,
     "base_hit_rate": 0.5748743718592965,
-    "base_avg_return": 0.014825639561722866
+    "base_avg_return": 0.014820970521938905
    }
   },
   {
-   "symbol": "ADANIPORTS",
-   "price": 1823.9,
-   "atr": 40.03,
-   "sma50": 1852.95,
-   "sma200": 1725.07,
-   "score": 33,
+   "symbol": "BHARTIARTL",
+   "price": 1940.0,
+   "atr": 43.2,
+   "sma50": 2021.92,
+   "sma200": 1891.49,
+   "score": 37,
    "signal": "AVOID",
-   "stop_loss": 1703.8,
-   "target": 2024.07,
+   "stop_loss": 1810.4,
+   "target": 2155.99,
    "reasons": [
     "Price below 50-day average (weak)",
     "50-day above 200-day average (uptrend)",
-    "3-month move +2.1%",
-    "RSI 39"
+    "3-month move +6.8%",
+    "RSI 35"
    ],
    "history": {
-    "signals": 424,
-    "hit_rate": 0.5707547169811321,
-    "avg_return": 0.026397792165808443,
-    "base_hit_rate": 0.6381909547738693,
-    "base_avg_return": 0.04425643859324298
+    "signals": 529,
+    "hit_rate": 0.7599243856332704,
+    "avg_return": 0.05280279328873262,
+    "base_hit_rate": 0.7125628140703517,
+    "base_avg_return": 0.04325178156114303
    }
   },
   {
    "symbol": "BAJAJ-AUTO",
-   "price": 10350.0,
-   "atr": 239.17,
-   "sma50": 10467.96,
-   "sma200": 10414.9,
-   "score": 33,
+   "price": 10385.0,
+   "atr": 232.44,
+   "sma50": 10474.98,
+   "sma200": 10418.63,
+   "score": 34,
    "signal": "AVOID",
-   "stop_loss": 9632.49,
-   "target": 11545.84,
+   "stop_loss": 9687.67,
+   "target": 11547.21,
    "reasons": [
     "Price below 50-day average (weak)",
     "50-day above 200-day average (uptrend)",
-    "3-month move -9.7%",
-    "RSI 47"
+    "3-month move -8.6%",
+    "RSI 48"
    ],
    "history": {
     "signals": 473,
     "hit_rate": 0.7526427061310782,
-    "avg_return": 0.06490920565504851,
+    "avg_return": 0.06490920173239674,
     "base_hit_rate": 0.6954773869346733,
-    "base_avg_return": 0.055155802176186375
+    "base_avg_return": 0.055183637776742844
+   }
+  },
+  {
+   "symbol": "ASIANPAINT",
+   "price": 2470.0,
+   "atr": 57.24,
+   "sma50": 2489.38,
+   "sma200": 2512.51,
+   "score": 32,
+   "signal": "AVOID",
+   "stop_loss": 2298.29,
+   "target": 2756.19,
+   "reasons": [
+    "Price below 50-day average (weak)",
+    "50-day below 200-day average (downtrend)",
+    "3-month move +1.1%",
+    "RSI 41"
+   ],
+   "history": {
+    "signals": 198,
+    "hit_rate": 0.2727272727272727,
+    "avg_return": -0.047336185388738974,
+    "base_hit_rate": 0.5095477386934674,
+    "base_avg_return": -0.0020275347330339756
+   }
+  },
+  {
+   "symbol": "ADANIPORTS",
+   "price": 1797.3,
+   "atr": 40.89,
+   "sma50": 1853.82,
+   "sma200": 1726.74,
+   "score": 31,
+   "signal": "AVOID",
+   "stop_loss": 1674.63,
+   "target": 2001.74,
+   "reasons": [
+    "Price below 50-day average (weak)",
+    "50-day above 200-day average (uptrend)",
+    "3-month move +0.1%",
+    "RSI 34"
+   ],
+   "history": {
+    "signals": 424,
+    "hit_rate": 0.5707547169811321,
+    "avg_return": 0.026397794005633912,
+    "base_hit_rate": 0.6381909547738693,
+    "base_avg_return": 0.04419863487582273
+   }
+  },
+  {
+   "symbol": "NTPC",
+   "price": 316.2,
+   "atr": 6.46,
+   "sma50": 316.88,
+   "sma200": 343.6,
+   "score": 29,
+   "signal": "AVOID",
+   "stop_loss": 296.81,
+   "target": 348.51,
+   "reasons": [
+    "Price below 50-day average (weak)",
+    "50-day below 200-day average (downtrend)",
+    "3-month move -2.6%",
+    "RSI 46"
+   ],
+   "history": {
+    "signals": 475,
+    "hit_rate": 0.6926315789473684,
+    "avg_return": 0.04928845149153851,
+    "base_hit_rate": 0.6492462311557788,
+    "base_avg_return": 0.03727857411706739
+   }
+  },
+  {
+   "symbol": "ONGC",
+   "price": 216.54,
+   "atr": 3.12,
+   "sma50": 221.07,
+   "sma200": 240.4,
+   "score": 27,
+   "signal": "AVOID",
+   "stop_loss": 207.19,
+   "target": 232.12,
+   "reasons": [
+    "Price below 50-day average (weak)",
+    "50-day below 200-day average (downtrend)",
+    "3-month move -5.1%",
+    "RSI 41"
+   ],
+   "history": {
+    "signals": 436,
+    "hit_rate": 0.6857798165137615,
+    "avg_return": 0.050750954939078836,
+    "base_hit_rate": 0.6100502512562814,
+    "base_avg_return": 0.03653682806181821
    }
   },
   {
    "symbol": "RELIANCE",
-   "price": 1235.0,
-   "atr": 25.14,
-   "sma50": 1282.94,
-   "sma200": 1307.88,
+   "price": 1228.8,
+   "atr": 24.24,
+   "sma50": 1284.34,
+   "sma200": 1307.27,
    "score": 21,
    "signal": "AVOID",
-   "stop_loss": 1159.59,
-   "target": 1360.69,
+   "stop_loss": 1156.07,
+   "target": 1350.01,
    "reasons": [
     "Price below 50-day average (weak)",
     "50-day below 200-day average (downtrend)",
-    "3-month move -1.0%",
-    "RSI 31"
+    "3-month move -0.9%",
+    "RSI 30"
    ],
    "history": {
     "signals": 252,
     "hit_rate": 0.3412698412698413,
-    "avg_return": -0.013489213495287464,
+    "avg_return": -0.013489211449089983,
     "base_hit_rate": 0.46934673366834173,
-    "base_avg_return": 0.007792637982129836
+    "base_avg_return": 0.007719731028038426
    }
   },
   {
    "symbol": "SBILIFE",
-   "price": 1743.9,
-   "atr": 40.54,
-   "sma50": 1757.85,
-   "sma200": 1804.43,
+   "price": 1739.5,
+   "atr": 39.46,
+   "sma50": 1759.02,
+   "sma200": 1802.98,
    "score": 21,
    "signal": "AVOID",
-   "stop_loss": 1622.29,
-   "target": 1946.59,
+   "stop_loss": 1621.13,
+   "target": 1936.78,
    "reasons": [
     "Price below 50-day average (weak)",
     "50-day below 200-day average (downtrend)",
-    "3-month move -0.7%",
+    "3-month move -1.0%",
     "RSI 39"
    ],
    "history": {
     "signals": 381,
     "hit_rate": 0.5354330708661418,
-    "avg_return": -0.00883514947446943,
+    "avg_return": -0.008835149467913925,
     "base_hit_rate": 0.5919597989949749,
-    "base_avg_return": 0.019363966316596117
-   }
-  },
-  {
-   "symbol": "ONGC",
-   "price": 217.89,
-   "atr": 3.11,
-   "sma50": 220.99,
-   "sma200": 240.67,
-   "score": 18,
-   "signal": "AVOID",
-   "stop_loss": 208.55,
-   "target": 233.46,
-   "reasons": [
-    "Price below 50-day average (weak)",
-    "50-day below 200-day average (downtrend)",
-    "3-month move -4.3%",
-    "RSI 44"
-   ],
-   "history": {
-    "signals": 436,
-    "hit_rate": 0.6857798165137615,
-    "avg_return": 0.050750952576288956,
-    "base_hit_rate": 0.6110552763819096,
-    "base_avg_return": 0.03670619734128878
+    "base_avg_return": 0.019370553281108423
    }
   },
   {
    "symbol": "COALINDIA",
-   "price": 382.4,
-   "atr": 6.18,
-   "sma50": 392.34,
-   "sma200": 411.77,
-   "score": 17,
+   "price": 383.0,
+   "atr": 5.96,
+   "sma50": 392.11,
+   "sma200": 411.66,
+   "score": 14,
    "signal": "AVOID",
-   "stop_loss": 363.87,
-   "target": 413.28,
+   "stop_loss": 365.12,
+   "target": 412.8,
    "reasons": [
     "Price below 50-day average (weak)",
     "50-day below 200-day average (downtrend)",
-    "3-month move -5.4%",
-    "RSI 41"
+    "3-month move -8.2%",
+    "RSI 42"
    ],
    "history": {
-    "signals": 444,
-    "hit_rate": 0.6058558558558559,
-    "avg_return": 0.04785002356072155,
-    "base_hit_rate": 0.6110552763819096,
-    "base_avg_return": 0.04009488266940615
+    "signals": 443,
+    "hit_rate": 0.6049661399548533,
+    "avg_return": 0.04781791126056374,
+    "base_hit_rate": 0.6100502512562814,
+    "base_avg_return": 0.04002091232720579
    }
   },
   {
    "symbol": "ADANIENT",
-   "price": 2260.0,
-   "atr": 70.2,
-   "sma50": 2589.16,
-   "sma200": 2683.64,
+   "price": 2286.8,
+   "atr": 70.44,
+   "sma50": 2582.3,
+   "sma200": 2684.46,
    "score": 8,
    "signal": "AVOID",
-   "stop_loss": 2049.39,
-   "target": 2611.01,
+   "stop_loss": 2075.48,
+   "target": 2638.99,
    "reasons": [
     "Price below 50-day average (weak)",
     "50-day below 200-day average (downtrend)",
-    "3-month move -24.0%",
-    "RSI 17"
+    "3-month move -23.7%",
+    "RSI 22"
    ],
    "history": {
     "signals": 276,
     "hit_rate": 0.40942028985507245,
-    "avg_return": -0.03596191960999034,
-    "base_hit_rate": 0.4763819095477387,
-    "base_avg_return": 0.005283620208731677
+    "avg_return": -0.035961920774850734,
+    "base_hit_rate": 0.47537688442211057,
+    "base_avg_return": 0.004945640367903171
    }
   },
   {
    "symbol": "SHRIRAMFIN",
-   "price": 874.3,
-   "atr": 25.92,
-   "sma50": 917.02,
-   "sma200": 976.81,
+   "price": 872.3,
+   "atr": 24.71,
+   "sma50": 916.02,
+   "sma200": 975.98,
    "score": 8,
    "signal": "AVOID",
-   "stop_loss": 796.53,
-   "target": 1003.92,
+   "stop_loss": 798.17,
+   "target": 995.85,
    "reasons": [
     "Price below 50-day average (weak)",
     "50-day below 200-day average (downtrend)",
-    "3-month move -12.9%",
+    "3-month move -12.6%",
     "RSI 39"
    ],
    "history": {
     "signals": 466,
     "hit_rate": 0.5965665236051502,
-    "avg_return": 0.04711142297168867,
+    "avg_return": 0.047111421701442016,
     "base_hit_rate": 0.6532663316582915,
-    "base_avg_return": 0.06744377471641569
+    "base_avg_return": 0.0673326545475544
    }
   },
   {
    "symbol": "JIOFIN",
-   "price": 204.5,
-   "atr": 4.41,
-   "sma50": 217.03,
-   "sma200": 232.7,
+   "price": 203.1,
+   "atr": 4.29,
+   "sma50": 216.83,
+   "sma200": 232.47,
    "score": 3,
    "signal": "AVOID",
-   "stop_loss": 191.27,
-   "target": 226.55,
+   "stop_loss": 190.24,
+   "target": 224.53,
    "reasons": [
     "Price below 50-day average (weak)",
     "50-day below 200-day average (downtrend)",
-    "3-month move -11.1%",
-    "RSI 34"
+    "3-month move -12.0%",
+    "RSI 32"
    ],
    "history": {
     "signals": 76,
     "hit_rate": 0.17105263157894737,
     "avg_return": -0.043207465573471604,
-    "base_hit_rate": 0.3219178082191781,
-    "base_avg_return": -0.02395639528043826
+    "base_hit_rate": 0.3213675213675214,
+    "base_avg_return": -0.02393153515334345
    }
   },
   {
    "symbol": "TATASTEEL",
-   "price": 159.32,
-   "atr": 3.41,
-   "sma50": 170.54,
-   "sma200": 187.53,
+   "price": 158.41,
+   "atr": 3.33,
+   "sma50": 170.26,
+   "sma200": 187.28,
    "score": 3,
    "signal": "AVOID",
-   "stop_loss": 149.09,
-   "target": 176.37,
+   "stop_loss": 148.41,
+   "target": 175.08,
    "reasons": [
     "Price below 50-day average (weak)",
     "50-day below 200-day average (downtrend)",
-    "3-month move -13.1%",
-    "RSI 37"
+    "3-month move -14.4%",
+    "RSI 36"
    ],
    "history": {
     "signals": 440,
     "hit_rate": 0.65,
     "avg_return": 0.02403017151428338,
-    "base_hit_rate": 0.6190954773869347,
-    "base_avg_return": 0.028570792963731478
+    "base_hit_rate": 0.6180904522613065,
+    "base_avg_return": 0.028408838240994605
    }
   }
  ],
@@ -1184,7 +1184,7 @@
    "symbol": "COALINDIA",
    "name": "COAL INDIA LTD",
    "sector": "Energy",
-   "price": 382.4,
+   "price": 383.0,
    "score": 93,
    "signal": "ACCUMULATE",
    "reasons": [
@@ -1204,7 +1204,7 @@
    "symbol": "JSWSTEEL",
    "name": "JSW STEEL LIMITED",
    "sector": "Basic Materials",
-   "price": 1307.2,
+   "price": 1309.4,
    "score": 93,
    "signal": "ACCUMULATE",
    "reasons": [
@@ -1223,7 +1223,7 @@
    "symbol": "AXISBANK",
    "name": "AXIS BANK LIMITED",
    "sector": "Financial Services",
-   "price": 1401.1,
+   "price": 1393.3,
    "score": 89,
    "signal": "ACCUMULATE",
    "reasons": [
@@ -1242,7 +1242,7 @@
    "symbol": "BEL",
    "name": "BHARAT ELECTRONICS LTD",
    "sector": "Industrials",
-   "price": 423.95,
+   "price": 412.4,
    "score": 86,
    "signal": "ACCUMULATE",
    "reasons": [
@@ -1251,9 +1251,9 @@
     "Earnings growth +20%",
     "Revenue growth +26%",
     "Debt-to-equity 0%",
-    "P/E 48",
+    "P/E 47",
     "5-year price growth 45% a year",
-    "-9% from 52-week high"
+    "-12% from 52-week high"
    ],
    "missing": []
   },
@@ -1261,7 +1261,7 @@
    "symbol": "TCS",
    "name": "TATA CONSULTANCY SERV LT",
    "sector": "Technology",
-   "price": 2500.0,
+   "price": 2474.9,
    "score": 86,
    "signal": "ACCUMULATE",
    "reasons": [
@@ -1270,7 +1270,7 @@
     "Earnings growth +15%",
     "Revenue growth +11%",
     "Debt-to-equity 10%",
-    "P/E 18",
+    "P/E 17",
     "5-year price growth -5% a year",
     "-22% from 52-week high"
    ],
@@ -1280,7 +1280,7 @@
    "symbol": "BAJAJ-AUTO",
    "name": "BAJAJ AUTO LIMITED",
    "sector": "Consumer Cyclical",
-   "price": 10350.0,
+   "price": 10385.0,
    "score": 85,
    "signal": "ACCUMULATE",
    "reasons": [
@@ -1300,7 +1300,7 @@
    "symbol": "EICHERMOT",
    "name": "EICHER MOTORS LTD",
    "sector": "Consumer Cyclical",
-   "price": 8404.0,
+   "price": 8335.0,
    "score": 85,
    "signal": "ACCUMULATE",
    "reasons": [
@@ -1309,7 +1309,7 @@
     "Earnings growth +15%",
     "Revenue growth +20%",
     "Debt-to-equity 2%",
-    "P/E 39",
+    "P/E 38",
     "5-year price growth 29% a year",
     "-1% from 52-week high"
    ],
@@ -1319,7 +1319,7 @@
    "symbol": "ICICIBANK",
    "name": "ICICI BANK LTD.",
    "sector": "Financial Services",
-   "price": 1632.1,
+   "price": 1630.0,
    "score": 85,
    "signal": "ACCUMULATE",
    "reasons": [
@@ -1338,7 +1338,7 @@
    "symbol": "M&M",
    "name": "MAHINDRA & MAHINDRA LTD",
    "sector": "Consumer Cyclical",
-   "price": 3504.6,
+   "price": 3442.0,
    "score": 85,
    "signal": "ACCUMULATE",
    "reasons": [
@@ -1349,7 +1349,7 @@
     "Debt-to-equity 133%",
     "P/E 20",
     "5-year price growth 35% a year",
-    "-7% from 52-week high"
+    "-9% from 52-week high"
    ],
    "missing": []
   },
@@ -1357,7 +1357,7 @@
    "symbol": "SBIN",
    "name": "STATE BANK OF INDIA",
    "sector": "Financial Services",
-   "price": 1091.8,
+   "price": 1092.0,
    "score": 85,
    "signal": "ACCUMULATE",
    "reasons": [
@@ -1376,7 +1376,7 @@
    "symbol": "BAJFINANCE",
    "name": "BAJAJ FINANCE LIMITED",
    "sector": "Financial Services",
-   "price": 1087.0,
+   "price": 1075.0,
    "score": 83,
    "signal": "ACCUMULATE",
    "reasons": [
@@ -1387,7 +1387,7 @@
     "Bank/finance firm: debt ratio not scored",
     "P/E 31",
     "5-year price growth 10% a year",
-    "-6% from 52-week high"
+    "-7% from 52-week high"
    ],
    "missing": []
   },
@@ -1395,7 +1395,7 @@
    "symbol": "TECHM",
    "name": "TECH MAHINDRA LIMITED",
    "sector": "Technology",
-   "price": 924.1,
+   "price": 890.7,
    "score": 83,
    "signal": "ACCUMULATE",
    "reasons": [
@@ -1404,9 +1404,9 @@
     "Earnings growth +32%",
     "Revenue growth +16%",
     "Debt-to-equity 7%",
-    "P/E 30",
-    "5-year price growth 5% a year",
-    "-4% from 52-week high"
+    "P/E 29",
+    "5-year price growth 4% a year",
+    "-8% from 52-week high"
    ],
    "missing": []
   },
@@ -1414,7 +1414,7 @@
    "symbol": "TRENT",
    "name": "TRENT LTD",
    "sector": "Consumer Cyclical",
-   "price": 3203.5,
+   "price": 3211.0,
    "score": 83,
    "signal": "ACCUMULATE",
    "reasons": [
@@ -1433,7 +1433,7 @@
    "symbol": "SHRIRAMFIN",
    "name": "SHRIRAM FINANCE LIMITED",
    "sector": "Financial Services",
-   "price": 874.3,
+   "price": 872.3,
    "score": 82,
    "signal": "ACCUMULATE",
    "reasons": [
@@ -1453,7 +1453,7 @@
    "symbol": "BHARTIARTL",
    "name": "BHARTI AIRTEL LIMITED",
    "sector": "Communication Services",
-   "price": 1990.0,
+   "price": 1940.0,
    "score": 80,
    "signal": "ACCUMULATE",
    "reasons": [
@@ -1462,29 +1462,9 @@
     "Earnings growth +26%",
     "Revenue growth +17%",
     "Debt-to-equity 100%",
-    "P/E 40",
-    "5-year price growth 25% a year",
-    "-8% from 52-week high"
-   ],
-   "missing": []
-  },
-  {
-   "symbol": "ONGC",
-   "name": "OIL AND NATURAL GAS CORP.",
-   "sector": "Energy",
-   "price": 217.89,
-   "score": 79,
-   "signal": "ACCUMULATE",
-   "reasons": [
-    "Return on equity 12%",
-    "Profit margin 7%",
-    "Earnings growth +55%",
-    "Revenue growth +26%",
-    "Debt-to-equity 42%",
-    "P/E 6",
-    "5-year price growth 16% a year",
-    "Price below 200-day average",
-    "-25% from 52-week high"
+    "P/E 39",
+    "5-year price growth 24% a year",
+    "-10% from 52-week high"
    ],
    "missing": []
   },
@@ -1492,8 +1472,8 @@
    "symbol": "ADANIPORTS",
    "name": "ADANI PORT & SEZ LTD",
    "sector": "Industrials",
-   "price": 1823.9,
-   "score": 75,
+   "price": 1797.3,
+   "score": 79,
    "signal": "ACCUMULATE",
    "reasons": [
     "Return on equity 16%",
@@ -1503,7 +1483,27 @@
     "Debt-to-equity 63%",
     "P/E 30",
     "5-year price growth 21% a year",
-    "-6% from 52-week high"
+    "-7% from 52-week high"
+   ],
+   "missing": []
+  },
+  {
+   "symbol": "ONGC",
+   "name": "OIL AND NATURAL GAS CORP.",
+   "sector": "Energy",
+   "price": 216.54,
+   "score": 79,
+   "signal": "ACCUMULATE",
+   "reasons": [
+    "Return on equity 12%",
+    "Profit margin 7%",
+    "Earnings growth +55%",
+    "Revenue growth +26%",
+    "Debt-to-equity 42%",
+    "P/E 5",
+    "5-year price growth 16% a year",
+    "Price below 200-day average",
+    "-25% from 52-week high"
    ],
    "missing": []
   },
@@ -1511,7 +1511,7 @@
    "symbol": "APOLLOHOSP",
    "name": "APOLLO HOSPITALS ENTER. L",
    "sector": "Healthcare",
-   "price": 9484.5,
+   "price": 9457.5,
    "score": 75,
    "signal": "ACCUMULATE",
    "reasons": [
@@ -1520,9 +1520,9 @@
     "Earnings growth +32%",
     "Revenue growth +21%",
     "Debt-to-equity 73%",
-    "P/E 61",
+    "P/E 60",
     "5-year price growth 15% a year",
-    "-1% from 52-week high"
+    "-2% from 52-week high"
    ],
    "missing": []
   },
@@ -1530,7 +1530,7 @@
    "symbol": "HDFCBANK",
    "name": "HDFC BANK LTD",
    "sector": "Financial Services",
-   "price": 865.0,
+   "price": 859.8,
    "score": 75,
    "signal": "ACCUMULATE",
    "reasons": [
@@ -1541,7 +1541,7 @@
     "Bank/finance firm: debt ratio not scored",
     "P/E 19",
     "5-year price growth 5% a year",
-    "-12% from 52-week high"
+    "-13% from 52-week high"
    ],
    "missing": []
   },
@@ -1549,7 +1549,7 @@
    "symbol": "HINDALCO",
    "name": "HINDALCO  INDUSTRIES  LTD",
    "sector": "Basic Materials",
-   "price": 917.75,
+   "price": 919.55,
    "score": 75,
    "signal": "ACCUMULATE",
    "reasons": [
@@ -1566,10 +1566,29 @@
    "missing": []
   },
   {
+   "symbol": "ITC",
+   "name": "ITC LTD",
+   "sector": "Consumer Defensive",
+   "price": 296.5,
+   "score": 75,
+   "signal": "ACCUMULATE",
+   "reasons": [
+    "Return on equity 27%",
+    "Profit margin 24%",
+    "Earnings growth -19%",
+    "Revenue growth +4%",
+    "Debt-to-equity 1%",
+    "P/E 20",
+    "5-year price growth 12% a year",
+    "-24% from 52-week high"
+   ],
+   "missing": []
+  },
+  {
    "symbol": "NTPC",
    "name": "NTPC LTD",
    "sector": "Utilities",
-   "price": 319.4,
+   "price": 316.2,
    "score": 75,
    "signal": "ACCUMULATE",
    "reasons": [
@@ -1589,7 +1608,7 @@
    "symbol": "HCLTECH",
    "name": "HCL TECHNOLOGIES LTD",
    "sector": "Technology",
-   "price": 1425.0,
+   "price": 1394.0,
    "score": 71,
    "signal": "ACCUMULATE",
    "reasons": [
@@ -1599,27 +1618,8 @@
     "Revenue growth +2%",
     "Debt-to-equity 8%",
     "P/E 21",
-    "5-year price growth 7% a year",
-    "-14% from 52-week high"
-   ],
-   "missing": []
-  },
-  {
-   "symbol": "ITC",
-   "name": "ITC LTD",
-   "sector": "Consumer Defensive",
-   "price": 303.9,
-   "score": 71,
-   "signal": "ACCUMULATE",
-   "reasons": [
-    "Return on equity 27%",
-    "Profit margin 24%",
-    "Earnings growth -19%",
-    "Revenue growth +4%",
-    "Debt-to-equity 1%",
-    "P/E 20",
-    "5-year price growth 12% a year",
-    "-22% from 52-week high"
+    "5-year price growth 6% a year",
+    "-16% from 52-week high"
    ],
    "missing": []
   },
@@ -1627,7 +1627,7 @@
    "symbol": "TITAN",
    "name": "TITAN COMPANY LIMITED",
    "sector": "Consumer Cyclical",
-   "price": 4845.0,
+   "price": 4776.0,
    "score": 71,
    "signal": "ACCUMULATE",
    "reasons": [
@@ -1636,9 +1636,9 @@
     "Earnings growth +114%",
     "Revenue growth +10%",
     "Debt-to-equity 219%",
-    "P/E 61",
+    "P/E 60",
     "5-year price growth 16% a year",
-    "-6% from 52-week high"
+    "-8% from 52-week high"
    ],
    "missing": []
   },
@@ -1646,7 +1646,7 @@
    "symbol": "KOTAKBANK",
    "name": "KOTAK MAHINDRA BANK LTD",
    "sector": "Financial Services",
-   "price": 510.6,
+   "price": 510.0,
    "score": 70,
    "signal": "ACCUMULATE",
    "reasons": [
@@ -1665,7 +1665,7 @@
    "symbol": "LT",
    "name": "LARSEN & TOUBRO LTD.",
    "sector": "Industrials",
-   "price": 4285.4,
+   "price": 4220.0,
    "score": 70,
    "signal": "ACCUMULATE",
    "reasons": [
@@ -1676,7 +1676,7 @@
     "Debt-to-equity 105%",
     "P/E 33",
     "5-year price growth 19% a year",
-    "-2% from 52-week high"
+    "-4% from 52-week high"
    ],
    "missing": []
   },
@@ -1684,7 +1684,7 @@
    "symbol": "NESTLEIND",
    "name": "NESTLE INDIA LIMITED",
    "sector": "Consumer Defensive",
-   "price": 1294.1,
+   "price": 1281.5,
    "score": 70,
    "signal": "ACCUMULATE",
    "reasons": [
@@ -1696,7 +1696,7 @@
     "P/E 61",
     "5-year price growth 7% a year",
     "Price below 200-day average",
-    "-16% from 52-week high"
+    "-17% from 52-week high"
    ],
    "missing": []
   },
@@ -1704,7 +1704,7 @@
    "symbol": "ULTRACEMCO",
    "name": "ULTRATECH CEMENT LIMITED",
    "sector": "Basic Materials",
-   "price": 11930.0,
+   "price": 11797.0,
    "score": 70,
    "signal": "ACCUMULATE",
    "reasons": [
@@ -1715,7 +1715,7 @@
     "Debt-to-equity 38%",
     "P/E 40",
     "5-year price growth 11% a year",
-    "-8% from 52-week high"
+    "-9% from 52-week high"
    ],
    "missing": []
   },
@@ -1723,7 +1723,7 @@
    "symbol": "HINDUNILVR",
    "name": "HINDUSTAN UNILEVER LTD.",
    "sector": "Consumer Defensive",
-   "price": 2189.0,
+   "price": 2125.0,
    "score": 67,
    "signal": "WATCH",
    "reasons": [
@@ -1732,9 +1732,9 @@
     "Earnings growth +4%",
     "Revenue growth +12%",
     "Debt-to-equity 3%",
-    "P/E 49",
-    "5-year price growth 1% a year",
-    "-9% from 52-week high"
+    "P/E 47",
+    "5-year price growth 0% a year",
+    "-12% from 52-week high"
    ],
    "missing": []
   },
@@ -1742,7 +1742,7 @@
    "symbol": "POWERGRID",
    "name": "POWER GRID CORP. LTD.",
    "sector": "Utilities",
-   "price": 268.2,
+   "price": 267.8,
    "score": 66,
    "signal": "WATCH",
    "reasons": [
@@ -1752,7 +1752,7 @@
     "Revenue growth +3%",
     "Debt-to-equity 146%",
     "P/E 15",
-    "5-year price growth 16% a year",
+    "5-year price growth 17% a year",
     "Price below 200-day average",
     "-15% from 52-week high"
    ],
@@ -1762,7 +1762,7 @@
    "symbol": "SUNPHARMA",
    "name": "SUN PHARMACEUTICAL IND L",
    "sector": "Healthcare",
-   "price": 2154.0,
+   "price": 2130.5,
    "score": 65,
    "signal": "WATCH",
    "reasons": [
@@ -1773,7 +1773,7 @@
     "Debt-to-equity 4%",
     "P/E 47",
     "5-year price growth 23% a year",
-    "-1% from 52-week high"
+    "-2% from 52-week high"
    ],
    "missing": []
   },
@@ -1781,7 +1781,7 @@
    "symbol": "TATASTEEL",
    "name": "TATA STEEL LIMITED",
    "sector": "Basic Materials",
-   "price": 159.32,
+   "price": 158.41,
    "score": 65,
    "signal": "WATCH",
    "reasons": [
@@ -1793,7 +1793,7 @@
     "P/E 17",
     "5-year price growth 10% a year",
     "Price below 200-day average",
-    "-26% from 52-week high"
+    "-27% from 52-week high"
    ],
    "missing": []
   },
@@ -1801,7 +1801,7 @@
    "symbol": "MAXHEALTH",
    "name": "MAX HEALTHCARE INS LTD",
    "sector": "Healthcare",
-   "price": 1109.0,
+   "price": 1095.2,
    "score": 65,
    "signal": "WATCH",
    "reasons": [
@@ -1810,28 +1810,9 @@
     "Earnings growth -16%",
     "Revenue growth +20%",
     "Debt-to-equity 33%",
-    "P/E 79",
+    "P/E 78",
     "5-year price growth 22% a year",
-    "-4% from 52-week high"
-   ],
-   "missing": []
-  },
-  {
-   "symbol": "ASIANPAINT",
-   "name": "ASIAN PAINTS LIMITED",
-   "sector": "Basic Materials",
-   "price": 2515.0,
-   "score": 64,
-   "signal": "WATCH",
-   "reasons": [
-    "Return on equity 23%",
-    "Profit margin 13%",
-    "Earnings growth +8%",
-    "Revenue growth +17%",
-    "Debt-to-equity 21%",
-    "P/E 50",
-    "5-year price growth -4% a year",
-    "-12% from 52-week high"
+    "-5% from 52-week high"
    ],
    "missing": []
   },
@@ -1839,7 +1820,7 @@
    "symbol": "BAJAJFINSV",
    "name": "BAJAJ FINSERV LTD.",
    "sector": "Financial Services",
-   "price": 1825.9,
+   "price": 1823.7,
    "score": 62,
    "signal": "WATCH",
    "reasons": [
@@ -1859,7 +1840,7 @@
    "symbol": "ETERNAL",
    "name": "ETERNAL LIMITED",
    "sector": "Consumer Cyclical",
-   "price": 410.5,
+   "price": 407.15,
    "score": 62,
    "signal": "WATCH",
    "reasons": [
@@ -1868,28 +1849,9 @@
     "Earnings growth +86%",
     "Revenue growth +78%",
     "Debt-to-equity 18%",
-    "P/E 775",
+    "P/E 768",
     "5-year price growth 25% a year",
-    "-0% from 52-week high"
-   ],
-   "missing": []
-  },
-  {
-   "symbol": "WIPRO",
-   "name": "WIPRO LTD",
-   "sector": "Technology",
-   "price": 187.06,
-   "score": 62,
-   "signal": "WATCH",
-   "reasons": [
-    "Return on equity 16%",
-    "Profit margin 14%",
-    "Earnings growth +4%",
-    "Revenue growth +9%",
-    "Debt-to-equity 28%",
-    "P/E 15",
-    "5-year price growth -10% a year",
-    "-29% from 52-week high"
+    "-1% from 52-week high"
    ],
    "missing": []
   },
@@ -1897,7 +1859,7 @@
    "symbol": "RELIANCE",
    "name": "RELIANCE INDUSTRIES LTD",
    "sector": "Energy",
-   "price": 1235.0,
+   "price": 1228.8,
    "score": 60,
    "signal": "WATCH",
    "reasons": [
@@ -1917,7 +1879,7 @@
    "symbol": "MARUTI",
    "name": "MARUTI SUZUKI INDIA LTD.",
    "sector": "Consumer Cyclical",
-   "price": 13450.0,
+   "price": 13231.0,
    "score": 59,
    "signal": "WATCH",
    "reasons": [
@@ -1928,7 +1890,7 @@
     "Debt-to-equity 0%",
     "P/E 31",
     "5-year price growth 14% a year",
-    "-21% from 52-week high"
+    "-23% from 52-week high"
    ],
    "missing": []
   },
@@ -1936,7 +1898,7 @@
    "symbol": "TATACONSUM",
    "name": "TATA CONSUMER PRODUCT LTD",
    "sector": "Consumer Defensive",
-   "price": 1159.7,
+   "price": 1140.0,
    "score": 57,
    "signal": "WATCH",
    "reasons": [
@@ -1945,9 +1907,29 @@
     "Earnings growth +16%",
     "Revenue growth +14%",
     "Debt-to-equity 11%",
-    "P/E 68",
+    "P/E 66",
     "5-year price growth 11% a year",
-    "-8% from 52-week high"
+    "-10% from 52-week high"
+   ],
+   "missing": []
+  },
+  {
+   "symbol": "ASIANPAINT",
+   "name": "ASIAN PAINTS LIMITED",
+   "sector": "Basic Materials",
+   "price": 2470.0,
+   "score": 56,
+   "signal": "WATCH",
+   "reasons": [
+    "Return on equity 23%",
+    "Profit margin 13%",
+    "Earnings growth +8%",
+    "Revenue growth +17%",
+    "Debt-to-equity 21%",
+    "P/E 49",
+    "5-year price growth -5% a year",
+    "Price below 200-day average",
+    "-14% from 52-week high"
    ],
    "missing": []
   },
@@ -1955,7 +1937,7 @@
    "symbol": "INFY",
    "name": "INFOSYS LIMITED",
    "sector": "Technology",
-   "price": 1106.0,
+   "price": 1083.5,
    "score": 55,
    "signal": "WATCH",
    "reasons": [
@@ -1964,10 +1946,30 @@
     "Earnings growth -0%",
     "Revenue growth +1%",
     "Debt-to-equity 9%",
-    "P/E 15",
-    "5-year price growth -7% a year",
+    "P/E 14",
+    "5-year price growth -8% a year",
     "Price below 200-day average",
-    "-32% from 52-week high"
+    "-33% from 52-week high"
+   ],
+   "missing": []
+  },
+  {
+   "symbol": "WIPRO",
+   "name": "WIPRO LTD",
+   "sector": "Technology",
+   "price": 182.13,
+   "score": 51,
+   "signal": "SKIP",
+   "reasons": [
+    "Return on equity 16%",
+    "Profit margin 14%",
+    "Earnings growth +4%",
+    "Revenue growth +9%",
+    "Debt-to-equity 28%",
+    "P/E 14",
+    "5-year price growth -11% a year",
+    "Price below 200-day average",
+    "-31% from 52-week high"
    ],
    "missing": []
   },
@@ -1975,7 +1977,7 @@
    "symbol": "SBILIFE",
    "name": "SBI LIFE INSURANCE CO LTD",
    "sector": "Financial Services",
-   "price": 1743.9,
+   "price": 1739.5,
    "score": 48,
    "signal": "SKIP",
    "reasons": [
@@ -1995,7 +1997,7 @@
    "symbol": "CIPLA",
    "name": "CIPLA LTD",
    "sector": "Healthcare",
-   "price": 1564.5,
+   "price": 1536.6,
    "score": 47,
    "signal": "SKIP",
    "reasons": [
@@ -2004,9 +2006,9 @@
     "Earnings growth -35%",
     "Revenue growth -1%",
     "Debt-to-equity 2%",
-    "P/E 44",
+    "P/E 43",
     "5-year price growth 12% a year",
-    "-2% from 52-week high"
+    "-3% from 52-week high"
    ],
    "missing": []
   },
@@ -2014,7 +2016,7 @@
    "symbol": "HDFCLIFE",
    "name": "HDFC LIFE INS CO LTD",
    "sector": "Financial Services",
-   "price": 587.3,
+   "price": 583.15,
    "score": 45,
    "signal": "SKIP",
    "reasons": [
@@ -2025,7 +2027,7 @@
     "Bank/finance firm: debt ratio not scored",
     "P/E 62",
     "5-year price growth -1% a year",
-    "-24% from 52-week high"
+    "-25% from 52-week high"
    ],
    "missing": []
   },
@@ -2033,7 +2035,7 @@
    "symbol": "DRREDDY",
    "name": "DR. REDDY S LABORATORIES",
    "sector": "Healthcare",
-   "price": 1345.0,
+   "price": 1329.5,
    "score": 42,
    "signal": "SKIP",
    "reasons": [
@@ -2044,7 +2046,7 @@
     "Debt-to-equity 19%",
     "P/E 40",
     "5-year price growth 8% a year",
-    "-7% from 52-week high"
+    "-8% from 52-week high"
    ],
    "missing": []
   },
@@ -2052,7 +2054,7 @@
    "symbol": "GRASIM",
    "name": "GRASIM INDUSTRIES LTD",
    "sector": "Basic Materials",
-   "price": 3103.0,
+   "price": 3123.4,
    "score": 41,
    "signal": "SKIP",
    "reasons": [
@@ -2060,8 +2062,8 @@
     "Profit margin 3%",
     "Revenue growth +26%",
     "Debt-to-equity 144%",
-    "P/E 44",
-    "5-year price growth 14% a year",
+    "P/E 43",
+    "5-year price growth 15% a year",
     "-8% from 52-week high"
    ],
    "missing": [
@@ -2072,7 +2074,7 @@
    "symbol": "INDIGO",
    "name": "INTERGLOBE AVIATION LTD",
    "sector": "Industrials",
-   "price": 5412.5,
+   "price": 5300.0,
    "score": 41,
    "signal": "SKIP",
    "reasons": [
@@ -2081,7 +2083,7 @@
     "Revenue growth +26%",
     "Debt-to-equity 1739%",
     "5-year price growth 22% a year",
-    "-7% from 52-week high"
+    "-9% from 52-week high"
    ],
    "missing": [
     "earnings growth",
@@ -2092,7 +2094,7 @@
    "symbol": "JIOFIN",
    "name": "JIO FIN SERVICES LTD",
    "sector": "Financial Services",
-   "price": 204.5,
+   "price": 203.1,
    "score": 26,
    "signal": "SKIP",
    "reasons": [
@@ -2101,10 +2103,10 @@
     "Earnings growth -54%",
     "Revenue growth +27%",
     "Bank/finance firm: debt ratio not scored",
-    "P/E 78",
+    "P/E 77",
     "3-year price growth -6% a year",
     "Price below 200-day average",
-    "-32% from 52-week high"
+    "-33% from 52-week high"
    ],
    "missing": []
   },
@@ -2112,7 +2114,7 @@
    "symbol": "ADANIENT",
    "name": "ADANI ENTERPRISES LIMITED",
    "sector": "Energy",
-   "price": 2260.0,
+   "price": 2286.8,
    "score": 25,
    "signal": "SKIP",
    "reasons": [
@@ -2121,20 +2123,20 @@
     "Earnings growth -60%",
     "Revenue growth +75%",
     "Debt-to-equity 114%",
-    "P/E 48",
+    "P/E 49",
     "5-year price growth 6% a year",
     "Price below 200-day average",
-    "-30% from 52-week high"
+    "-29% from 52-week high"
    ],
    "missing": []
   }
  ],
  "market": {
   "status": "OK",
-  "d1": -0.0014,
-  "d5": -0.0145,
-  "from_high": -0.0305,
-  "level": 25526.0,
+  "d1": -0.0096,
+  "d5": -0.0148,
+  "from_high": -0.0398,
+  "level": 25280.4,
   "reasons": []
  },
  "news": {
@@ -2440,6 +2442,12 @@
   ],
   "GRASIM": [
    {
+    "title": "Shell to Exit Silicon Ranch, Completes Sprng Energy Sale",
+    "link": "https://finance.yahoo.com/energy/articles/shell-exit-silicon-ranch-completes-174923550.html",
+    "source": "Rigzone.com",
+    "date": "2026-12-23"
+   },
+   {
     "title": "BlackRock fund invests $163mn in India's Aditya Birla Renewables",
     "link": "http://www.intellinews.com/blackrock-fund-invests-163mn-in-indias-aditya-birla-renewables/",
     "source": "IntelliNews",
@@ -2450,12 +2458,6 @@
     "link": "https://www.energymonitor.ai/news/aditya-birla-renewables-secures-mufg-loan/",
     "source": "Energy Monitor",
     "date": "2026-08-24"
-   },
-   {
-    "title": "Grasim Industries Ltd (BOM:500300) (Q1 2027) Earnings Call Highlights: Record Revenue and ...",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/grasim-industries-ltd-bom-500300-230607098.html",
-    "source": "GuruFocus.com",
-    "date": "2026-08-12"
    }
   ],
   "HCLTECH": [
